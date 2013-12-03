@@ -1,3 +1,12 @@
+
+## Platform support
+
+* Mac OS 10.5+
+* Ubuntu
+* Debian
+
+## Dependencies
+
 * PHP5.3
 * curl
 * gcc, binutil, autoconf, libxml, zlib, readline
