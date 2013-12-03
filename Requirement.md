@@ -1,11 +1,10 @@
-
-## Platform support
+### Platform support
 
 * Mac OS 10.5+
 * Ubuntu
 * Debian
 
-## Dependencies
+### Dependencies
 
 * PHP5.3
 * curl
