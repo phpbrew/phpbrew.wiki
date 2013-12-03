@@ -1,5 +1,3 @@
-## Requirement
-
 * PHP5.3
 * curl
 * gcc, binutil, autoconf, libxml, zlib, readline
