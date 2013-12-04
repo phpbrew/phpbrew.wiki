@@ -34,6 +34,10 @@ sudo apt-get install autoconf automake curl build-essential libxslt1-dev re2c li
 sudo apt-get build-dep php5
 ```
 
+Install `libssl-dev` if you need to enable openssl.
+
+Install `libicu-dev` if you need to enable i18n.
+
 ### Fedora Requirement
 
 ```bash
