@@ -1,7 +1,7 @@
 
-
 [[Requirement]]
 
+[[Migrating from homebrew-php to phpbrew|Migrating-from-homebrew-php-to-phpbrew]]
 
 [[Contribution]]
 
@@ -193,5 +193,4 @@ Compile php with OPCache support:
 ```bash
 phpbrew install 5.5.5 +opcache
 ```
-
 
