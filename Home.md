@@ -20,8 +20,7 @@ If it shows references not found, you may speicify +gd variant with `shared` val
 
 The command above compiles your gd extension into gd.so (shared library)
 
-Apache2 support
----------------
+### Apache2 support
 
 To compile php with apache2 SAPI support:
 
@@ -67,8 +66,7 @@ apache module you needed, after modifying it, remember
 to restart your apache http server. :)
 
 
-Openssl support
-------------------------------
+### OpenSSL support
 
 If you want to compile php with openssl support, you just add the `openssl` variant
 
@@ -84,8 +82,7 @@ If you need to compile the openssl as a shared library:
 
     phpbrew install 5.4.12 +openssl=shared
 
-Compile php with extra options
-------------------------------
+### Compile php with extra options
 
 If you want to use extra configure options, which are not included in phpbrew variants,
 You may append a `--` double dash to separate your custom options, e.g.,
@@ -93,8 +90,7 @@ You may append a `--` double dash to separate your custom options, e.g.,
     phpbrew install 5.4.12 -- --with-freetype-dir=/opt/local --with-png-dir=/opt/local
 
 
-Install phpbrew into system-wide environment
----------------------------------------------
+### Install phpbrew into system-wide environment
 
 First, sudo as a root user or login as a root user:
 
