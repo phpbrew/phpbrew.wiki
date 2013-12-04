@@ -9,6 +9,57 @@
 Cookbook
 --------
 
+### Setting up prefered lookup prefix
+
+phpbrew automatically detects the library prefix and include prefix for each different variant. for example, 
+if you want to include gd extension support, phpbrew finds if `gd2.h` exists in your include prefix.
+
+Now you can specify your prefered lookup prefix for HomeBrew, Macports, Linux
+or setup your customized prefix for the library prefix auto-lookup.
+
+If you're using HomeBrew, you can simply type:
+
+```
+phpbrew lookup-prefix homebrew
+```
+
+After you setup the lookup prefix, phpbrew will do all the stuff automatically.
+
+let's take the `+gd` variant as an example, when you install phpbrew with `+gd`
+variant, phpbrew expands the options to:
+
+    --with-gd=/usr/local/Cellar \
+        --with-png-dir=/usr/local/Cellar \
+        --with-jpeg-dir=/usr/local/Cellar \
+        --with-freetype-dir=/usr/local/Cellar  \
+        --enable-gd-native-ttf
+
+If you're using Macports, simply type:
+
+```
+phpbrew lookup-prefix macports
+```
+
+Then the same variant above can be expanded to:
+
+    --with-gd=/opt/local --with-png-dir=/opt/local \
+        --with-jpeg-dir=/usr/local \
+        --with-freetype-dir=/usr/local  \
+        --enable-gd-native-ttf
+
+You may also specify your custom prefix by typing:
+
+```
+phpbrew lookup-prefix ~/local
+```
+
+Again, the options can be expanded to:
+
+    --with-gd=~/local --with-png-dir=~/local \
+        --with-jpeg-dir=~/local \
+        --with-freetype-dir=~/local  \
+        --enable-gd-native-ttf
+
 ### GD support
 
 To compile php with gd library support:
