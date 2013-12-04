@@ -135,4 +135,12 @@ were installed by non-root user.
 
     chown -R root: /opt/phpbrew
 
+### OPCache Support
+
+Compile php with OPCache support:
+
+```bash
+phpbrew install 5.5.5 +opcache
+```
+
 
