@@ -1,4 +1,4 @@
-Written by Raphael Stolt [gist](https://gist.github.com/raphaelstolt/5988689)
+Written by Raphael Stolt [original gist](https://gist.github.com/raphaelstolt/5988689)
 
 #Migrating from [homebrew-php](https://github.com/josegonzalez/homebrew-php) to [phpbrew](https://github.com/c9s/phpbrew)
 
