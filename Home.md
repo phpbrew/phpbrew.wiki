@@ -43,8 +43,8 @@ phpbrew lookup-prefix macports
 Then the same variant above can be expanded to:
 
     --with-gd=/opt/local --with-png-dir=/opt/local \
-        --with-jpeg-dir=/usr/local \
-        --with-freetype-dir=/usr/local  \
+        --with-jpeg-dir=/opt/local \
+        --with-freetype-dir=/opt/local  \
         --enable-gd-native-ttf
 
 You may also specify your custom prefix by typing:
