@@ -1,6 +1,6 @@
 Written by Raphael Stolt [original gist](https://gist.github.com/raphaelstolt/5988689)
 
-#Migrating from [homebrew-php](https://github.com/josegonzalez/homebrew-php) to [phpbrew](https://github.com/c9s/phpbrew)
+## Migrating from [homebrew-php](https://github.com/josegonzalez/homebrew-php) to [phpbrew](https://github.com/c9s/phpbrew)
 
 After installing [phpbrew](https://github.com/c9s/phpbrew#install-phpbrew) it's time to install a set of chosen PHP versions. My picks at the time of this writing were:
 
