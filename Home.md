@@ -20,6 +20,7 @@ If it shows references not found, you may speicify +gd variant with `shared` val
 
     phpbrew install 5.4.12 +gd=shared
 
+The command above compiles your gd extension into gd.so (shared library)
 
 Apache2 support
 ---------------
@@ -34,7 +35,7 @@ speicify apxs2 with the full path, for example if you need to compile your php w
 
     phpbrew install 5.4.12 +apxs2=/opt/local/apache2/bin/apxs
 
-This will patch the `configure` script to let me install the modphp module file
+This will patch the `configure` script to let you install the modphp module file
 with different version. but you still have to modify the config file manually
 if you need to change the php version.
 
