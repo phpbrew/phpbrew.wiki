@@ -2,10 +2,9 @@
 
 
 Cookbook
-====================
+--------
 
-GD support
-----------
+### GD support
 
 To compile php with gd library support:
 
