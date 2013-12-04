@@ -15,7 +15,7 @@
 MacPorts users:
 
 ```bash
-port install curl automake autoconf icu depof:php5 mcrypt re2c gettext openssl
+port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt re2c gettext openssl
 ```
 
 HomeBrew users:
