@@ -1,5 +1,3 @@
-## Contribution Guide
-
 Please checkout `develop` branch for feature development.
 
 For bug fix, you may fix it directly on `master`.
