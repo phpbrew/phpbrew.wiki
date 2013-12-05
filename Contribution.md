@@ -1,6 +1,15 @@
+## Contribution Guide
+
 Please checkout `develop` branch for feature development.
 
 For bug fix, you may fix it directly on `master`.
+
+### Build Status
+
+master: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=master)](https://travis-ci.org/c9s/phpbrew)
+
+develop: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=develop)](https://travis-ci.org/c9s/phpbrew)
+
 
 
 
