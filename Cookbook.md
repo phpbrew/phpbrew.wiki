@@ -14,7 +14,7 @@ phpbrew lookup-prefix homebrew
 
 After you setup the lookup prefix, phpbrew will do all the stuff automatically.
 
-let's take the `+gd` variant as an example, when you install phpbrew with `+gd`
+let's take the `+gd` variant as an example, when you install php with `+gd`
 variant, phpbrew expands the options to:
 
     --with-gd=/usr/local/Cellar \
