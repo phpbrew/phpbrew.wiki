@@ -1,4 +1,6 @@
-Please checkout `develop` branch for feature development.
+Before sending your pull request for new features and design, please discuss your idea first with us.
+
+To develop new features, please checkout `develop` branch for development.
 
 For bug fix, you may fix it directly on `master`.
 
