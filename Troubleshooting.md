@@ -1,14 +1,14 @@
-* can not configure with gd:
+### can not configure with gd
 
     run with +gd=shared,/usr variant, which will be expanded to "--with-gd=shared,/usr"
 
-* configure: error: Please reinstall the iconv library:
+### configure: error: Please reinstall the iconv library:
 
     please try with +iconv=shared variant
 
         phpbrew install 5.4.22 +iconv=shared
 
-* library or header file not found:
+### library or header file not found
 
     * check if you installed the library (.a or .so)
     * check if you installed the header files (.h files)
