@@ -4,9 +4,15 @@
 
 ### configure: error: Please reinstall the iconv library:
 
-    please try with +iconv=shared variant
+    there is a php build system bug on Linux: <https://bugs.php.net/bug.php?id=48451>
 
-        phpbrew install 5.4.22 +iconv=shared
+    please try to configure with `+iconv=shared` or `+iconv`
+
+        phpbrew --debug install 5.4.22 +iconv=shared
+  
+    or
+
+        phpbrew --debug install 5.4.22 +iconv
 
 ### library or header file not found
 
