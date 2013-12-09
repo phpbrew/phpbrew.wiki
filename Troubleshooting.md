@@ -1,6 +1,8 @@
-### can not configure with gd
+### can not configure with +gd
 
-Run with +gd=shared,/usr variant, which will be expanded to "--with-gd=shared,/usr"
+Run with `+gd=shared,/usr` variant, which will be expanded to `--with-gd=shared,/usr`, e.g.,
+
+    phpbrew install 5.4.22 +gd=shared,/usr
 
 ### configure: error: Please reinstall the iconv library:
 
