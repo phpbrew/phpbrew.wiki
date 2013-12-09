@@ -16,6 +16,13 @@ or
 
      phpbrew --debug install 5.4.22 +iconv
 
+### iconv: undefined reference to `libiconv_open'
+
+https://bugs.php.net/bug.php?id=42547
+
+https://bugs.php.net/bug.php?id=52611
+
+
 ### library or header file not found
 
 * check if you installed the library (.a or .so)
