@@ -1,4 +1,3 @@
-
 ### PHPBrew Guide
 
 [[Requirement]]
@@ -7,6 +6,7 @@
 
 [[Contribution]]
 
+[[TroubleShooting]]
 
 
 ### See also
