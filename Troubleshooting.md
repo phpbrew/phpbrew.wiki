@@ -1,36 +1,36 @@
 ### can not configure with gd
 
-    run with +gd=shared,/usr variant, which will be expanded to "--with-gd=shared,/usr"
+Run with +gd=shared,/usr variant, which will be expanded to "--with-gd=shared,/usr"
 
 ### configure: error: Please reinstall the iconv library:
 
-    there is a php build system bug on Linux: <https://bugs.php.net/bug.php?id=48451>
+There is a php build system bug on Linux: <https://bugs.php.net/bug.php?id=48451>
 
-    please try to configure with `+iconv=shared` or `+iconv`
+Please try to configure with `+iconv=shared` or `+iconv`
 
-        phpbrew --debug install 5.4.22 +iconv=shared
+     phpbrew --debug install 5.4.22 +iconv=shared
   
-    or
+or
 
-        phpbrew --debug install 5.4.22 +iconv
+     phpbrew --debug install 5.4.22 +iconv
 
 ### library or header file not found
 
-    * check if you installed the library (.a or .so)
-    * check if you installed the header files (.h files)
-    * print the configure options to see which directory is using,
-      run phpbrew install with `-d` or `--debug` flag to see what's the configure options, e.g.,
+* check if you installed the library (.a or .so)
+* check if you installed the header files (.h files)
+* print the configure options to see which directory is using,
+  run phpbrew install with `-d` or `--debug` flag to see what's the configure options, e.g.,
 
-            $ phpbrew -d install 5.4.22
+        $ phpbrew -d install 5.4.22
 
-    * search for the location of the required header files:
+* search for the location of the required header files:
 
-            $ locate foobar.h
+        $ locate foobar.h
 
-    * search for the location of the required so files:
+* search for the location of the required so files:
 
-            $ locate foobar.so
+        $ locate foobar.so
 
-    * try `php-config` to see the configure options of the current running php, and compare the options with your debug message, then adjust your variant to match the options.
+* try `php-config` to see the configure options of the current running php, and compare the options with your debug message, then adjust your variant to match the options.
 
     * If you still can not resolve the problem, then please fire an issue with your phpbrew version, OS, configure options.
