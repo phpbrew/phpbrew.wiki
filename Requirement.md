@@ -1,3 +1,7 @@
+The requirements are for you to run phpbrew and build your PHP. to build your PHP, you need a lot of libraries installed on your system.
+
+The instructions below help you to get the things done.
+
 ### Platform support
 
 * Mac OS 10.5+
@@ -25,19 +29,43 @@ brew install automake autoconf curl pcre re2c mhash libtool icu4c gettext jpeg l
 brew link icu4c
 ```
 
-### Ubuntu/Debian Requirement
+### Ubuntu 13.04 Requirement
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
+#### Install Minimum Requirement (pure php without default variant)
+
 ```bash
-sudo apt-get install autoconf automake curl build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev mcrypt libmcrypt-dev
-sudo apt-get install libreadline-dev
-sudo apt-get build-dep php5
+apt-get build-dep php5
+apt-get install -y php5 php5-dev php-pear autoconf automake curl build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev libreadline-dev
 ```
 
-Install `libssl-dev` if you need to enable openssl.
+#### Install Medium Requirement (+gd, +openssl, +gettext)
 
-Install `libicu-dev` if you need to enable i18n.
+```bash
+apt-get build-dep php5
+apt-get install -y libfreetype6 libfreetype6-dev libpng12-0 libpng12-dev libjpeg-dev libjpeg8-dev libjpeg8  libgd-dev libgd3 libxpm4
+apt-get install -y libssl-dev openssl
+apt-get install -y gettext libgettextpo-dev libgettextpo0
+apt-get install -y libicu48 libicu-dev
+apt-get install -y libmhash-dev libmhash2
+apt-get install -y libmcrypt-dev libmcrypt4
+```
+
+#### Database-Related Requirement
+
+With MySQL:
+
+```bash
+apt-get install mysql-server mysql-client libmysqlclient-dev libmysqld-dev
+```
+
+With PostgreSQL:
+
+```bash
+apt-get install postgresql postgresql-client postgresql-contrib
+```
+
 
 ### Fedora Requirement
 
