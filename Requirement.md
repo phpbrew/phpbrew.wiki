@@ -40,7 +40,7 @@ apt-get build-dep php5
 apt-get install -y php5 php5-dev php-pear autoconf automake curl build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev libreadline-dev
 ```
 
-#### Install Medium Requirement (+gd, +openssl, +gettext)
+#### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
 
 ```bash
 apt-get build-dep php5
