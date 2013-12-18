@@ -23,6 +23,13 @@ https://bugs.php.net/bug.php?id=42547
 https://bugs.php.net/bug.php?id=52611
 
 
+
+### install php5.3.24 and it reports "unrecognized option -export-dynamic'"
+
+Please also add `+intl` variant, e.g.,
+
+    phpbrew install 5.3.12 +default +intl
+
 ### library or header file not found
 
 * check if you installed the library (.a or .so)
