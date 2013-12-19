@@ -182,3 +182,13 @@ Compile php with OPCache support:
 ```bash
 phpbrew install 5.5.5 +opcache
 ```
+
+### How do I apply a patch before building my PHP?
+
+Simply specify the option to apply a patch:
+
+    phpbrew install --patch [File Path] 5.4.22
+
+Please see the related issue here: https://github.com/c9s/phpbrew/issues/152
+
+
