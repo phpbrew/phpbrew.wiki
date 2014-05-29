@@ -10,7 +10,7 @@ The instructions below help you to get the things done.
 
 ### Dependencies
 
-* PHP5.3
+* PHP5.3+
 * curl
 * gcc, binutil, autoconf, libxml, zlib, readline
 
@@ -29,7 +29,7 @@ brew install automake autoconf curl pcre re2c mhash libtool icu4c gettext jpeg l
 brew link icu4c
 ```
 
-### Ubuntu 13.04 Requirement
+### Ubuntu 13.04 & 14.04 Requirement
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
