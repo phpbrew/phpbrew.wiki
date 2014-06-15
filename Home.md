@@ -1,14 +1,18 @@
 ### PHPBrew Guide
 
+#### For Users
+
 [[Requirement]]
 
 [[Cookbook]]
 
+[[TroubleShooting]]
+
+#### For Developers
+
 [[Contribution]]
 
 [[Release Process]]
-
-[[TroubleShooting]]
 
 
 ### See also
