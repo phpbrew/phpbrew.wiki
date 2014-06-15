@@ -17,7 +17,7 @@
 
 ### See also
 
-* [[日語指引]]
+* [[PHPBrew 日語指引]]
 
 * [[Migrating from homebrew-php to phpbrew|Migrating-from-homebrew-php-to-phpbrew]] written by Raphael Stolt 
 
