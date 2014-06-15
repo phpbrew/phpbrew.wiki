@@ -82,8 +82,8 @@ The compilation needs `onion` to do the job, please download onion from http://g
 
 ### Build Status
 
-master: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=master)](https://travis-ci.org/c9s/phpbrew)
+master: [![Build Status](https://travis-ci.org/phpbrew/phpbrew.png?branch=master)](https://travis-ci.org/c9s/phpbrew)
 
-develop: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=develop)](https://travis-ci.org/c9s/phpbrew)
+develop: [![Build Status](https://travis-ci.org/phpbrew/phpbrew.png?branch=develop)](https://travis-ci.org/c9s/phpbrew)
 
 
