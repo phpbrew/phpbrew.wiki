@@ -17,6 +17,29 @@ For bug fix, you may fix it directly on `master`.
 - DONT replace underlayer components just for replacing components. The replacement MUST be for new obvious features.
 
 
+#### Pull Request Proposal
+
+Please describe the details of your PR. For new features, please consult the PR template below:
+
+```
+## Purpose
+
+Describe the purpose of this PR.
+
+## Changes
+
+Describe the changes of this PR.
+
+## Effect
+
+Is there any effect if we merge this PR.
+
+## Tests
+
+The unit tests of this PR.
+
+```
+
 
 
 
