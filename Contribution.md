@@ -1,14 +1,21 @@
+### Before you start your works
+
 Before sending your pull request for new features and design, please discuss your idea first with us.
 
 To develop new features, please checkout `develop` branch for development.
 
 For bug fix, you may fix it directly on `master`.
 
-### Build Status
 
-master: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=master)](https://travis-ci.org/c9s/phpbrew)
+#### Development Policy
 
-develop: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=develop)](https://travis-ci.org/c9s/phpbrew)
+- DONT add too many dependencies just for few features.
+- You SHOULD keep the compiled phar file (phpbrew.phar) as small as possible.
+- You SHOULD add an unit test for the newly added feature.
+- PRs SHOULD pass the travis-ci tests, your PR can be merged sooner if your PR passed these tests.
+- Please follow the current coding style in PHPBrew.
+- DONT replace underlayer components just for replacing components. The replacement MUST be for new obvious features.
+
 
 
 
@@ -49,5 +56,11 @@ The compilation needs `onion` to do the job, please download onion from http://g
 - http://snaps.php.net/
 - http://www.php.net/releases/
 - http://downloads.php.net/stas/
+
+### Build Status
+
+master: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=master)](https://travis-ci.org/c9s/phpbrew)
+
+develop: [![Build Status](https://travis-ci.org/c9s/phpbrew.png?branch=develop)](https://travis-ci.org/c9s/phpbrew)
 
 
