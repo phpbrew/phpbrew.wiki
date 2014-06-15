@@ -41,15 +41,13 @@ The unit tests of this PR.
 ```
 
 
+### Setup Your Development Environment
 
-
-### Installing the dependencies
+#### Installing the dependencies
 
     $ composer install --dev
 
-
-### Changing Shell Script
-
+#### Changing Shell Script
 
 The main shell script is in `phpbrew.sh`, you may modify it then re-source it in your shell:
 
@@ -59,8 +57,7 @@ If everything works fine, you may update it to the InitCommand class:
 
     scripts/update-init-script
 
-
-### Changing PHP Code
+#### Changing PHP Code
 
 If you need to modify PHP source, you may run `bin/phpbrew` to test your code:
 
@@ -71,7 +68,6 @@ If everything works fine, you may re-compile the phpbrew phar file:
     scripts/compile
 
 The compilation needs `onion` to do the job, please download onion from http://github.com/c9s/Onion
-
 
 
 ### PHP Release channels
