@@ -1,6 +1,6 @@
-### Before you start your works
+### Before You Start Your Work
 
-Before sending your pull request for new features and design, please discuss your idea first with us.
+Please discuss your idea first on GitHub issues with us before sending your pull request for new features and design.
 
 To develop new features, please checkout `develop` branch for development.
 
