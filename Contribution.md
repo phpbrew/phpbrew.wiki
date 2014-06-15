@@ -12,7 +12,7 @@ For bug fix, you may fix it directly on `master`.
 - DONT add too many dependencies just for few features.
 - You SHOULD keep the compiled phar file (phpbrew.phar) as small as possible.
 - You SHOULD add an unit test for the newly added feature.
-- PRs SHOULD pass the travis-ci tests, your PR can be merged sooner if your PR passed these tests.
+- PRs SHOULD pass the travis-ci tests, your PR can get merged sooner if your PR passed these tests.
 - Please follow the current coding style in PHPBrew.
 - DONT replace underlayer components just for replacing components. The replacement MUST be for new obvious features.
 
