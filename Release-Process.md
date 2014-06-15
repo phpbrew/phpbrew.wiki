@@ -1,4 +1,4 @@
-Before you roll out a new release, please download PHPRelease.
+Before you roll out a new release, please download PHPRelease <https://github.com/c9s/PHPRelease>
 
 The release steps is defined in phprelease.ini file, PHPRelease will run unit tests, compile phar file, git tagging and pushing for you.
 
