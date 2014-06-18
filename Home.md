@@ -8,6 +8,8 @@
 
 [[TroubleShooting]]
 
+[[YAML config file]]
+
 #### For Developers
 
 [[Contribution]]
