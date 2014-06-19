@@ -8,7 +8,7 @@
 
 [[TroubleShooting]]
 
-[[YAML config file]]
+[[Setting up Configuration]]
 
 #### For Developers
 
