@@ -5,7 +5,19 @@ With the yaml config file you can do the following things:
 
 # YAML configuration file
 
-The yaml configuration file can be set by using the following command: _phpbrew init --cf=config.yaml_ or alternatively _phpbrew init --configFile=config.yaml_
+The yaml configuration file can be set by using the following command:
+
+```sh
+phpbrew init --cf=config.yaml
+```
+
+or alternatively:
+
+```sh
+phpbrew init --configFile=config.yaml
+```
+
+
 
 ```yaml
 virtualVariants:
