@@ -50,7 +50,7 @@ extensions:
 
 # Custom virtual variants feature
 
-The virtual variants are defined in the config file (see _virtualVariants_ in the config example above) and can overwrite the default configuration of the features (see _gd_ in the config example above), these config is only used if you call the custom virtual variant.
+The virtual variants are defined in the config file (see _variants_ in the config example above) and can overwrite the default configuration of the features (see _gd_ in the config example above), these config is only used if you call the custom virtual variant.
 
 # Presets of extensions
 
