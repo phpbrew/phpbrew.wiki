@@ -8,19 +8,19 @@ With the yaml config file you can do the following things:
 The yaml configuration file can be set by using the following command:
 
 ```sh
-phpbrew init --cf=config.yaml
+phpbrew init --c=config.yaml
 ```
 
 or alternatively:
 
 ```sh
-phpbrew init --configFile=config.yaml
+phpbrew init --config=config.yaml
 ```
 
 
 
 ```yaml
-virtualVariants:
+variants:
     dev:
         bcmath:
         bz2:
