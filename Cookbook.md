@@ -191,4 +191,10 @@ Simply specify the option to apply a patch:
 
 Please see the related issue here: https://github.com/c9s/phpbrew/issues/152
 
+### How do I install libevent extension?
+
+```bash
+phpbrew ext install libevent latest -- --with-libevent=/opt/local
+```
+
 
