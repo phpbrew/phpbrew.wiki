@@ -62,7 +62,9 @@ pkg-config --libs --cflags libpcre
 
 Then, set the include directory in the CFLAGS environment variable to install extension:
 
-   CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
+```sh
+CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
+```
 
 
 
