@@ -50,3 +50,22 @@ Please also add `+intl` variant, e.g.,
 * try `php-config` to see the configure options of the current running php, and compare the options with your debug message, then adjust your variant to match the options.
 
     * If you still can not resolve the problem, then please fire an issue with your phpbrew version, OS, configure options.
+
+### pcre.h is not found when installing extension
+
+
+Make sure that you've installed pcre package, you can run `pkg-config` to find out the include path:
+
+```
+pkg-config --libs --cflags libpcre
+```
+
+Then, set the include directory in the CFLAGS environment variable to install extension:
+
+   CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
+
+
+
+
+
+
