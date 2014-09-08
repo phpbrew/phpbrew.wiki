@@ -4,6 +4,12 @@ Run with `+gd=shared,/usr` variant, which will be expanded to `--with-gd=shared,
 
     phpbrew install 5.4.22 +gd=shared,/usr
 
+### On Ubuntu 14.04, configure: error: freetype.h not found:
+
+Execute the following command:
+
+    ln -s /usr/include/freetype2 /usr/include/freetype2/freetype
+
 ### configure: error: Please reinstall the iconv library:
 
 There is a php build system bug on Linux: <https://bugs.php.net/bug.php?id=48451>
@@ -65,7 +71,6 @@ Then, set the include directory in the CFLAGS environment variable to install ex
 ```sh
 CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ```
-
 
 
 
