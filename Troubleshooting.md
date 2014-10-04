@@ -72,6 +72,10 @@ Then, set the include directory in the CFLAGS environment variable to install ex
 CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ```
 
+### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
+
+It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
+
 
 
 
