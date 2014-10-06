@@ -71,7 +71,7 @@ apt-get install postgresql postgresql-client postgresql-contrib
 ### Fedora Requirement
 
 ```bash
-yum install php php-devel php-pear bzip2-devel yum-utils bison re2c libmcrypt-devel libpqxx-devel libxslt-devel
+yum install php php-devel php-pear bzip2-devel yum-utils bison re2c libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel
 yum-builddep php
 ```
 
