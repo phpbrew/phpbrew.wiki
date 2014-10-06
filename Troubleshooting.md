@@ -8,7 +8,7 @@ In file included from ~/.phpbrew/build/php-5.6.1/ext/mysql/php_mysql.c:69:
 #include "ext/mysqlnd/mysqlnd.h"
 ```
 
-I guess you were running extension installer to install mysql, please note that, mysql extension must be compiled during the PHP installation. so here is what I recommended:
+I guess you were running extension installer to install mysql, please note that, mysql extension must be compiled during the PHP installation. and here is what I recommended:
 
 ```
 phpbrew install +pdo+mysql
