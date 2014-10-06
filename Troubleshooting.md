@@ -1,3 +1,19 @@
+### fatal error: 'ext/mysqlnd/mysqlnd.h' file not found
+
+if you got:
+
+```
+In file included from ~/.phpbrew/build/php-5.6.1/ext/mysql/php_mysql.c:69:
+./php_mysql_structs.h:39:10: 
+#include "ext/mysqlnd/mysqlnd.h"
+```
+
+I guess you were running extension installer to install mysql, please note that, mysql extension must be compiled during the PHP installation. so here is what I recommended:
+
+```
+phpbrew install +pdo+mysql
+```
+
 ### can not configure with +gd
 
 Run with `+gd=shared,/usr` variant, which will be expanded to `--with-gd=shared,/usr`, e.g.,
@@ -75,7 +91,6 @@ CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
 
 It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
-
 
 
 
