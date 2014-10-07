@@ -58,6 +58,11 @@ Please also add `+intl` variant, e.g.,
 
     phpbrew install 5.3.12 +default +intl
 
+Related issues:
+
+- https://github.com/phpbrew/phpbrew/issues/83
+- https://github.com/phpbrew/phpbrew/issues/249
+
 ### library or header file not found
 
 * check if you installed the library (.a or .so)
@@ -97,7 +102,6 @@ CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
 
 It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
-
 
 
 
