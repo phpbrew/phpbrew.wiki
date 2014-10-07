@@ -1,3 +1,26 @@
+### Using ramdisk to build PHP
+
+PHPBrew has a out of the box feature that you can specify the directory for building your PHP just like this:
+
+```
+$ phpbrew install --build-dir /Volumes/ramdisk/phpbrew/build php-5.3.29 +default+intl
+```
+
+And you can combine the technics of creating RAM disk. for example, on Mac OS X, you can do this as root:
+
+```
+sudo -i
+
+SIZE=$((1 * 1024 * 2 * 1024))
+DEV=`hdiutil attach -nomount ram://$SIZE`
+DISKNAME=ramdisk
+export RAMDISK_DEV=$DEV
+RDROOT=/Volumes/$DISKNAME
+diskutil erasevolume HFS+ "ramdisk" $DEV
+diskutil enableOwnership $RDROOT
+```
+
+
 ### Setting up prefered lookup prefix
 
 phpbrew automatically detects the library prefix and include prefix for each different variant. for example, 
@@ -196,5 +219,4 @@ Please see the related issue here: https://github.com/c9s/phpbrew/issues/152
 ```bash
 phpbrew ext install libevent latest -- --with-libevent=/opt/local
 ```
-
 
