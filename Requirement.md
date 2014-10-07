@@ -33,14 +33,9 @@ brew link icu4c
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
-#### Install Minimum Requirement (pure php without default variant)
-
-```bash
-apt-get build-dep php5
-apt-get install -y php5 php5-dev php-pear autoconf automake curl build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev libreadline-dev
-```
-
 #### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
+
+We'd suggest you to install the requirement below to avoid configure failure.
 
 ```bash
 apt-get build-dep php5
@@ -52,6 +47,16 @@ apt-get install -y libicu48 libicu-dev
 apt-get install -y libmhash-dev libmhash2
 apt-get install -y libmcrypt-dev libmcrypt4
 ```
+
+#### Install Minimum Requirement (pure php without default variant)
+
+**FOR ADVANCED USERS**
+
+```bash
+apt-get build-dep php5
+apt-get install -y php5 php5-dev php-pear autoconf automake curl build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev libreadline-dev libicu-dev
+```
+
 
 #### Database-Related Requirement
 
