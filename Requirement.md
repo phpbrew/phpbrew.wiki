@@ -43,7 +43,7 @@ apt-get install -y php5 php5-dev php-pear autoconf automake curl build-essential
 apt-get install -y libfreetype6 libfreetype6-dev libpng12-0 libpng12-dev libjpeg-dev libjpeg8-dev libjpeg8  libgd-dev libgd3 libxpm4 libltdl7 libltdl-dev
 apt-get install -y libssl-dev openssl
 apt-get install -y gettext libgettextpo-dev libgettextpo0
-apt-get install -y libicu48 libicu-dev
+apt-get install -y libicu-dev
 apt-get install -y libmhash-dev libmhash2
 apt-get install -y libmcrypt-dev libmcrypt4
 ```
