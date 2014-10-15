@@ -21,12 +21,9 @@ And you can combine the technics of creating RAM disk. for example, on Mac OS X,
 sudo -i
 
 SIZE=$((1 * 1024 * 2 * 1024))
-DEV=`hdiutil attach -nomount ram://$SIZE`
-DISKNAME=ramdisk
-export RAMDISK_DEV=$DEV
-RDROOT=/Volumes/$DISKNAME
-diskutil erasevolume HFS+ "ramdisk" $DEV
-diskutil enableOwnership $RDROOT
+RAMDISK_DEV=`hdiutil attach -nomount ram://$SIZE`
+diskutil erasevolume HFS+ "ramdisk" $RAMDISK_DEV
+diskutil enableOwnership /Volumes/ramdisk
 ```
 
 On Linux, you can use ramdisk with tmpfs:
