@@ -29,6 +29,14 @@ diskutil erasevolume HFS+ "ramdisk" $DEV
 diskutil enableOwnership $RDROOT
 ```
 
+On Linux, you can use ramdisk with tmpfs:
+
+```
+mount -o size=1G -t tmpfs none /mnt/tmpfs
+```
+
+It requires around ~300MB to build one PHP release, if you want to build more PHP releases, you will need a larger ramdisk.
+
 
 ### Setting up prefered lookup prefix
 
