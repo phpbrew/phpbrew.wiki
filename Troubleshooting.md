@@ -1,3 +1,12 @@
+
+### Version < 5.3.22 not found
+
+It's because museum.php.net has been down for a while, for now, you can download older versions through the mirror of National Taiwan University. To do this, just pass a `--mirror [URL]` option to phpbrew:
+
+```
+$ phpbrew install --mirror http://ftp.ntu.edu.tw/tmp/php 5.3.10
+```
+
 ### fatal error: 'ext/mysqlnd/mysqlnd.h' file not found
 
 if you got:
@@ -102,6 +111,5 @@ CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
 
 It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
-
 
 
