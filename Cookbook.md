@@ -1,3 +1,12 @@
+### Specifying mirror site
+
+phpbrew 1.15 already shipped with the `--mirror [URL]` option, you may use the option to choose the mirror site instead of the default one:
+
+```
+$ phpbrew install --mirror http://ftp.ntu.edu.tw/tmp/php 5.3.22
+$ phpbrew install --mirror http://us.php.net 5.5.10
+```
+
 ### Using ramdisk to build PHP
 
 PHPBrew has a out of the box feature that you can specify the directory for building your PHP just like this:
@@ -219,4 +228,3 @@ Please see the related issue here: https://github.com/c9s/phpbrew/issues/152
 ```bash
 phpbrew ext install libevent latest -- --with-libevent=/opt/local
 ```
-
