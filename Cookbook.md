@@ -1,3 +1,24 @@
+### How to install the same PHP version with different variants?
+
+You build the first:
+
+```
+phpbrew install 5.5.17 +intl+icu
+```
+
+And you can inherit the variants and install as a different build by adding the `--alias` option:
+
+```
+phpbrew install --as php-5.5.17-debug 5.5.17 +debug
+```
+
+Switch between the different builds:
+
+```
+phpbrew use php-5.5.17-debug
+phpbrew use php-5.5.17
+```
+
 ### Specifying mirror site
 
 phpbrew 1.15 already shipped with the `--mirror [URL]` option, you may use the option to choose the mirror site instead of the default one:
