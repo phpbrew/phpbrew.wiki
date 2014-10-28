@@ -254,3 +254,9 @@ Please see the related issue here: https://github.com/c9s/phpbrew/issues/152
 ```bash
 phpbrew ext install libevent latest -- --with-libevent=/opt/local
 ```
+
+### How to install yaml extension?
+
+```sh
+phpbrew ext install yaml -- --with-yaml=/opt/local
+```
