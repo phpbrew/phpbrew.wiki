@@ -16,6 +16,7 @@
 
 [[Release Process]]
 
+[[Extension Installer]]
 
 ### See also
 
