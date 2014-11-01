@@ -10,6 +10,8 @@
 
 [[Setting up Configuration]]
 
+[[Extension Installer]]
+
 #### For Developers
 
 [[Contribution]]
