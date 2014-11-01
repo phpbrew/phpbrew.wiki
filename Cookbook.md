@@ -263,6 +263,13 @@ phpbrew ext install yaml -- --with-yaml=/opt/local
 
 ### How to install `pecl_http`?
 
+Before installing `pecl_http` you need to install `raphf` first:
+
+```
+phpbrew ext install raphf
+```
+
+And then..
 
 For HomeBrew users:
 
