@@ -4,7 +4,7 @@ When we refer the "extension name", we are referring the extension name we used 
 
 Please note that the `basename(ext_dir)` does not equal to the extension name ("xxx".so).
 
-The package name in package.xml does not equal to the extension name, we should respect the "providesextension" attribute.   e.g. `soap` extension.
+The package name in package.xml does not equal to the extension name, we should respect the "providesextension" attribute.   e.g. `soap` extension defines `ext_SOAP` instead of `soap` in the package name section.
 
 We should always respect the extension name by the following sequence:
 
