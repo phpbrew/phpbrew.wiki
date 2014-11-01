@@ -23,3 +23,9 @@ xhprof/extension/config.m4
 ```
 
 When running `phpize` to configure an extension, we should always change the current directory to the source directory.
+
+
+
+## Related Issues
+
+- https://github.com/phpbrew/phpbrew/issues/360
