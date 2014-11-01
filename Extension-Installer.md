@@ -32,10 +32,23 @@ To see the details of a Pecl extension that is not downloaded yet, you may speci
 phpbrew ext show --download xhprof
 ```
 
+You can also install an extension from GitHub:
+
+```
+phpbrew ext install https://github.com/c9s/cssmin.git
+```
+
+To see more detailed output of the installation, you may add `--debug` option to the command
+
+```
+phpbrew ext install https://github.com/c9s/cssmin.git
+```
+
+
 To list the installed / loaded extension:
 
 ```
-phpbrew ext --show-options --show-path
+phpbrew --debug ext --show-options --show-path
 ```
 
 To clean up the source diretory:
