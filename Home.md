@@ -12,6 +12,8 @@
 
 [[Extension Installer]]
 
+[[Semantic Install]]
+
 #### For Developers
 
 [[Contribution]]
