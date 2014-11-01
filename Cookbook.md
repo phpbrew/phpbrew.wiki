@@ -282,3 +282,10 @@ For MacPorts users:
 ```sh
 phpbrew ext install pecl_http -- --with-http-zlib-dir=/opt/local --with-http-libcurl-dir=/opt/local --with-http-libevent-dir=/opt/local
 ```
+
+If you saw `undefined symbol: php_persistent_handle_abandon`
+
+```sh
+phpbrew clean --purge pecl_http
+phpbrew --debug ext install pecl_http 1.7.6 -- --with-http-curl-requests=/opt/local --with-http-curl-libevent=/opt/local --with-http-zlib-compression=/opt/local
+```
