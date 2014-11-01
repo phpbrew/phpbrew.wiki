@@ -263,6 +263,14 @@ phpbrew ext install yaml -- --with-yaml=/opt/local
 
 ### How to install `pecl_http`?
 
+
+For HomeBrew users:
+
 ```sh
-phpbrew --debug ext install pecl_http -- --with-http-zlib-dir=/opt/local --with-http-libcurl-dir=/opt/local --with-http-libevent-dir=/opt/local
+phpbrew ext install pecl_http
+```
+
+For MacPorts users:
+```sh
+phpbrew ext install pecl_http -- --with-http-zlib-dir=/opt/local --with-http-libcurl-dir=/opt/local --with-http-libevent-dir=/opt/local
 ```
