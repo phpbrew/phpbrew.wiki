@@ -6,6 +6,9 @@ Please note that the `basename(ext_dir)` does not equal to the extension name ("
 
 When we run `ext install`, `ext enable` or `ext disable` we are actually referring the `directory` name instead of the actual extension name because we use the directory name to find the extension.
 
+Overall, the extension name of all core extensions are equal to their corresponding directory name, except some extensions might be downloaded from a GitHub repository and the repository name is not equal to the extension name.
+
+
 The package name in package.xml does not equal to the extension name, we should respect the "providesextension" attribute.   e.g. `soap` extension defines `ext_SOAP` instead of `soap` in the package name section.
 
 We should always respect the extension name by the following sequence:
