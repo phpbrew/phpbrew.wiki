@@ -265,8 +265,9 @@ phpbrew ext install yaml -- --with-yaml=/opt/local
 
 Before installing `pecl_http` you need to install `raphf` first:
 
-```
+```sh
 phpbrew ext install raphf
+phpbrew ext install propro
 ```
 
 And then..
