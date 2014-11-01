@@ -1,8 +1,10 @@
 ### Things About "extension name"
 
-When we refer the "extension name", we are referring the extension name we used for `extension_loaded()`
+When we refer the "extension name", we are referring the extension name we used for `extension_loaded()`.
 
 Please note that the `basename(ext_dir)` does not equal to the extension name ("xxx".so).
+
+When we run `ext install`, `ext enable` or `ext disable` we are actually referring the `directory` name instead of the actual extension name because we use the directory name to find the extension.
 
 The package name in package.xml does not equal to the extension name, we should respect the "providesextension" attribute.   e.g. `soap` extension defines `ext_SOAP` instead of `soap` in the package name section.
 
