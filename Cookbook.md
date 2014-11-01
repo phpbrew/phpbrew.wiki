@@ -260,3 +260,9 @@ phpbrew ext install libevent latest -- --with-libevent=/opt/local
 ```sh
 phpbrew ext install yaml -- --with-yaml=/opt/local
 ```
+
+### How to install `pecl_http`?
+
+```sh
+phpbrew --debug ext install pecl_http -- --with-http-zlib-dir=/opt/local --with-http-libcurl-dir=/opt/local --with-http-libevent-dir=/opt/local
+```
