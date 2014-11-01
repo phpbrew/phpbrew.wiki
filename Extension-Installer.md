@@ -15,4 +15,11 @@ We should always respect the extension name by the following sequence:
 
 The source directory is equal to the directory that contains a `config.m4` file.
 
-Chances are, the package.xml might be located at the root directory and the `config.m4` might be in a subdirectory. e.g. `xhprof`
+Chances are, the package.xml might be located at the root directory and the `config.m4` might be in a subdirectory. e.g. `xhprof`:
+
+```
+xhprof/package.xml
+xhprof/extension/config.m4
+```
+
+When running `phpize` to configure an extension, we should always change the current directory to the source directory.
