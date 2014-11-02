@@ -1,4 +1,4 @@
-### `You should not see this, please check if bashrc is sourced in your shell.`
+### You should not see this, please check if bashrc is sourced in your shell.
 
 If you saw this, please run `init` command to initialize the shell script file:
 
