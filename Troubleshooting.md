@@ -1,3 +1,18 @@
+### `You should not see this, please check if bashrc is sourced in your shell.`
+
+If you saw this, please run `init` command to initialize the shell script file:
+
+```
+phpbrew init
+```
+
+And to load the phpbrew function, please add the line below to your `.zshrc` or `.bashrc`, if the `.bashrc` does not exist, please try `.bash_profile` or `.profile` instead:
+
+```
+[[ -e ~/.phpbrew/bashrc ]] && source ~/.phpbrew/bashrc
+```
+
+Close your terminal and re-open a new one, run `which phpbrew` and see if it dumps the function code for you. If it does, then it's correct.
 
 ### Version < 5.3.22 not found
 
