@@ -289,3 +289,11 @@ If you saw `undefined symbol: php_persistent_handle_abandon`
 phpbrew ext clean --purge pecl_http
 phpbrew --debug ext install pecl_http 1.7.6 -- --with-http-curl-requests=/opt/local --with-http-curl-libevent=/opt/local --with-http-zlib-compression=/opt/local
 ```
+
+### How to install Imagick extension?
+
+To install imagick, you have to specify the prefix of your `Magick-config`. for me, it's `/opt/local/bin/Magick-config`, therefore I specify `/opt/local` as my configuration:
+
+```
+phpbrew --debug ext install imagick 3.1.2 -- --with-imagick=/opt/local
+```
