@@ -292,7 +292,14 @@ phpbrew --debug ext install pecl_http 1.7.6 -- --with-http-curl-requests=/opt/lo
 
 ### How to install Imagick extension?
 
-To install imagick, you have to specify the prefix of your `Magick-config`. for me, it's `/opt/local/bin/Magick-config`, therefore I specify `/opt/local` as my configuration:
+For Debian and Ubuntu users `libmagickwand-*` packages are required:
+
+```
+apt-get install libmagickwand-dev libmagickcore-dev
+phpbrew ext install imagick 
+```
+
+For OSX users, you have to specify the prefix of your `Magick-config`. for me, it's `/opt/local/bin/Magick-config`, therefore I specify `/opt/local` as my configuration:
 
 ```
 phpbrew --debug ext install imagick 3.1.2 -- --with-imagick=/opt/local
