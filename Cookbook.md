@@ -1,3 +1,17 @@
+### How to see the variants of the installed PHPs?
+
+```
+phpbrew list --variants 
+phpbrew list -v             # for abbr
+```
+
+### How to see the install prefix of the installed PHPs?
+
+```
+phpbrew list --dir 
+phpbrew list -d             # for abbr
+```
+
 ### How to install the same PHP version with different variants?
 
 You build the first:
