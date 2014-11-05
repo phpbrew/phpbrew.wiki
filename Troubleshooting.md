@@ -33,13 +33,29 @@ phpbrew ext show gd
             INI File: /Users/c9s/.phpbrew/php/php-5.5.17/var/db/gd.ini
            Extension: Core
                 Zend: no
-              Loaded: no
+              Loaded: yes
 
    Configure Options:
 
         --enable-gd-native-ttf           whether to enable truetype string function in GD
 
+        --enable-gd-jis-conv             whether to enable JIS-mapped Japanese font support in GD
+
         --with-gd[=DIR]                  for GD support
+
+        --with-vpx-dir[=DIR]             for the location of libvpx
+
+        --with-jpeg-dir[=DIR]            for the location of libjpeg
+
+        --with-png-dir[=DIR]             for the location of libpng
+
+        --with-zlib-dir[=DIR]            for the location of libz
+
+        --with-xpm-dir[=DIR]             for the location of libXpm
+
+        --with-freetype-dir[=DIR]        for FreeType 2
+
+        --with-t1lib[=DIR]               for T1lib support
 ```
 
 And add some configure options to fix your install:
