@@ -14,6 +14,22 @@ And to load the phpbrew function, please add the line below to your `.zshrc` or 
 
 Close your terminal and re-open a new one, run `which phpbrew` and see if it dumps the function code for you. If it does, then it's correct.
 
+
+### I can't install extension, why?
+
+If you see your extension installation failed, you should add `--debug` flag to see the debug message and see what makes it failed. Normally the failure is caused by missing configure options or wrong paths.
+
+```
+phpbrew --debug ext install gd
+```
+
+You can also check the configure options of the extension, by running:
+
+```
+phpbrew ext show gd
+```
+
+
 ### Version < 5.3.22 not found
 
 It's because museum.php.net has been down for a while, for now, you can download older versions through the mirror of National Taiwan University. To do this, just pass a `--mirror [URL]` option to phpbrew:
@@ -126,5 +142,4 @@ CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
 
 It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
-
 
