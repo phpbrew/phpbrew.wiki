@@ -181,3 +181,21 @@ CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
 
 It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
+
+
+### fatal error: ft2build.h: No such file or directory
+
+If you see this:
+```
+ext/gd/libgd/gdft.c:64:22: fatal error: ft2build.h: No such file or directory
+```
+
+It means you're missing freetype library, please install the freetype library and the header files, and append `--with-freetype-dir={prefix}` to the extension command.
+
+For me, my `ftbuild.h` is located at `/opt/local/include/freetype2/ft2build.h`, therefore I run:
+
+```
+phpbrew --debug ext install gd -- --with-freetype-dir=/opt/local
+```
+
+You can run `phpbrew ext show gd` to see the detail of the options.
