@@ -27,7 +27,30 @@ You can also check the configure options of the extension, by running:
 
 ```
 phpbrew ext show gd
+                Name: gd
+    Source Directory: /Users/c9s/.phpbrew/build/php-5.5.17/ext/gd
+              Config: /Users/c9s/.phpbrew/build/php-5.5.17/ext/gd/config.m4
+            INI File: /Users/c9s/.phpbrew/php/php-5.5.17/var/db/gd.ini
+           Extension: Core
+                Zend: no
+              Loaded: no
+
+   Configure Options:
+
+        --enable-gd-native-ttf           whether to enable truetype string function in GD
+
+        --with-gd[=DIR]                  for GD support
 ```
+
+And add some configure options to fix your install:
+
+```
+phpbrew --debug ext install gd -- --with-gd=/opt/local --with-png-dir=/opt/local --with-jpeg-dir=/opt/local
+```
+
+Please note that `--enable-gd-native-ttf` is only available on platforms support X11, or you will see: `fatal error: 'X11/xpm.h' file not found`
+
+
 
 
 ### Version < 5.3.22 not found
@@ -142,4 +165,3 @@ CFLAGS="-I/opt/local/include" phpbrew ext install pecl_HTTP
 ### PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'
 
 It seems this is caused by the Ioncube extension.  Make sure that the ioncube extension is disabled.  On centos, edit /etc/php.d/ioncube-loader.ini and comment the line out.
-
