@@ -14,6 +14,8 @@
 
 [[Semantic Install]]
 
+[[Using .phpbrewrc files]]
+
 #### For Developers
 
 [[Contribution]]
