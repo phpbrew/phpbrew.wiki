@@ -373,13 +373,12 @@ After you've checked, that you set your environment user, you're ready to go. Ju
 sudo service lighttpd restart
 ```
 
-To verify that it worked, you can add a file to your `server.document-root` (usually `/var/www`):
+To verify that it worked, you can add a file `info.php` to your `server.document-root` (usually `/var/www`) with 
 
-```php
-<?php phpinfo();
 ```
-
-You should see something along these lines in the header: **PHP Version 5.6.4** (the current used version).  
+<?php phpinfo()
+``` 
+Then open `http://localhost/info.php` and you should see something along these lines in the header: **PHP Version 5.6.4** (the current used version).  
 After switching to another version and restarting the server...
 
 ```
