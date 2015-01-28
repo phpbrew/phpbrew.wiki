@@ -318,3 +318,73 @@ For OSX users, you have to specify the prefix of your `Magick-config`. for me, i
 ```
 phpbrew --debug ext install imagick 3.1.2 -- --with-imagick=/opt/local
 ```
+
+### How to use with Lighttpd (Ubuntu)
+
+First, Lighttpd has to be installed via `sudo apt-get install lighttpd` or `sudo aptitude install lighttpd`.
+
+The next step is to tell Lighttpd which `php-cgi` binary should be used. This could be [added to the config manually](https://wiki.archlinux.org/index.php/lighttpd#PHP) and updated every time the PHP version is switched.
+
+But instead you can do this dynamically. For that include a startup script at the end of `/etc/lighttpd/lighttpd.conf` by adding this line:
+
+```
+include_shell "/etc/lighttpd/fastcgi.php"
+```
+
+Then create the script at `/etc/lighttpd/fastcgi.php` with the following contents (see comments for further explanation):
+
+```php
+#!/usr/bin/env php
+<?php
+// IMPORTANT:
+// This script isn't run in the environment context of the acting user.
+// So the next variable MUST be set to the user where phpbrew is installed, otherwise it's impossible to fetch the correct path of the php-cgi binary
+$ENV_USER = 'daniel';
+// This executes the bashrc from the environment user so that the correct path to the binary can be extracted
+$path = `su - $ENV_USER -c '. ~/.phpbrew/bashrc; echo \$PHPBREW_PATH'`;
+$path = trim($path).'/php-cgi';
+?>
+server.modules += ( "mod_fastcgi" )
+
+fastcgi.server = ( ".php" =>
+  ((
+    "socket" => "/tmp/php.socket",
+    "bin-path" => "<?php echo $path; ?>",
+    "bin-environment" => (
+      "PHP_FCGI_CHILDREN" => "16",
+      "PHP_FCGI_MAX_REQUESTS" => "10000"
+    ),
+    "min-procs" => 1,
+    "max-procs" => 1,
+    "idle-timeout" => 20
+  ))
+)
+```
+
+And make it executable
+
+```
+chmod +x /etc/lighttpd/fastcgi.php
+```
+
+After you've checked, that you set your environment user, you're ready to go. Just execute
+
+```
+sudo service lighttpd restart
+```
+
+To verify that it worked, you can add a file to your `server.document-root` (usually `/var/www`):
+
+```php
+<?php phpinfo();
+```
+
+You should see something along these lines in the header: **PHP Version 5.6.4** (the current used version).  
+After switching to another version and restarting the server...
+
+```
+$ phpbrew switch php-5.3.10
+$ sudo service lighttpd restart
+```
+
+... the header will show the changed version: **PHP Version 5.3.10**
