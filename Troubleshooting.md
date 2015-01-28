@@ -199,3 +199,28 @@ phpbrew --debug ext install gd -- --with-freetype-dir=/opt/local
 ```
 
 You can run `phpbrew ext show gd` to see the detail of the options.
+
+
+### error: dereferencing pointer to incomplete type
+
+On Ubuntu 14.04 trying to compile PHP versions of `5.4.0 <= PHP <= 5.4.6` or `5.3.1 <= PHP <= 5.3.16` you may receive this error:
+
+```
+/path/to/home/.phpbrew/build/php-{version}/ext/dom/node.c: In function ‘dom_canonicalization’:
+/path/to/home/.phpbrew/build/php-{version}/ext/dom/node.c:1898:21: error: dereferencing pointer to incomplete type
+    ret = buf->buffer->use;
+    ....
+```
+This occurs when `libxml2 >= 2.9.0` is installed.
+Patching the extraced sources will resolve this issue:
+
+```
+$ cd ~/.phpbrew/build/php-{version}/
+$ curl -s https://mail.gnome.org/archives/xml/2012-August/txtbgxGXAvz4N.txt | patch -p0
+patching file ext/dom/node.c
+patching file ext/dom/documenttype.c
+patching file ext/simplexml/simplexml.c
+```
+
+Related Issue:
+* https://github.com/phpbrew/phpbrew/issues/249
