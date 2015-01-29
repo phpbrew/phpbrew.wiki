@@ -227,7 +227,7 @@ Related Issue:
 
 
 
-### `configure: error: Unable to detect ICU prefix or no failed. Please verify ICU install prefix and make sure icu-config works.`
+### configure: error: Unable to detect ICU prefix or no failed. Please verify ICU install prefix and make sure icu-config works.
 
 If you got this:
 
