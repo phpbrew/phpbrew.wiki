@@ -224,3 +224,21 @@ patching file ext/simplexml/simplexml.c
 
 Related Issue:
 * https://github.com/phpbrew/phpbrew/issues/249
+
+
+
+### `configure: error: Unable to detect ICU prefix or no failed. Please verify ICU install prefix and make sure icu-config works.`
+
+If you got this:
+
+```
+checking for location of ICU headers and libraries... not found
+configure: error: Unable to detect ICU prefix or no failed. Please verify ICU install prefix and make sure icu-config works.
+```
+
+Your icu4c is not setup properly, you need to run:
+
+```
+brew install intltool icu4c
+brew link icu4c gettext --force
+```
