@@ -242,3 +242,20 @@ Your icu4c is not setup properly, you need to run:
 brew install intltool icu4c
 brew link icu4c gettext --force
 ```
+
+### error: name lookup timed out
+
+This error may appear when you try to run `known`, `install`, `update` or `download` commands. It refers to the network layer's latency during connection to the server or DNS lookup.
+
+Try to set a bigger timeout by `CONNECT_TIMEOUT` environment variable or `--connect-timeout` commands option. 
+
+```
+$ export CONNECT_TIMEOUT=30
+$ phpbrew known
+```
+
+or 
+
+```
+$ phpbrew known --connect-timeout=30
+```
