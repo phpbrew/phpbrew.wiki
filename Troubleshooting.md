@@ -259,3 +259,24 @@ or
 ```
 $ phpbrew known --connect-timeout=30
 ```
+
+### configure: error: Please reinstall readline - I cannot find readline.h
+Fedora, CentOS:
+
+```bash
+yum install readline-devel
+```
+
+### configure: error: mcrypt.h not found. Please reinstall libmcrypt.
+Fedora, CentOS:
+
+```bash
+yum install mcrypt libmcrypt-devel
+```
+
+### configure: error: Unable to find gd.h anywhere under /usr
+Fedora, CentOS:
+
+```bash
+yum install gd gd-devel
+```
