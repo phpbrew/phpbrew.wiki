@@ -311,7 +311,7 @@ checking for Apache 2.0 handler-module support via DSO through APXS... [Sat Jan 
 AH00526: Syntax error on line 74 of /etc/apache2/apache2.conf
 ```
 
-Apache 2.3+ requires you to load the environment variables before accessing the configurations from the `apxs2` binary. Hence, you need to run the command below to ensure apxs2 can read your apache2 config file:
+The apache2 on Ubuntu Linux requires you to load the environment variables before accessing the configurations from the `apxs2` binary. Hence, you need to run the command below to ensure apxs2 can read your apache2 config file:
 
 ```
 source /etc/apache2/envvars
