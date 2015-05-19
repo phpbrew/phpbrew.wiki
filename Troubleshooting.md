@@ -281,7 +281,9 @@ Fedora, CentOS:
 yum install gd gd-devel
 ```
 
-### My apache2 page doesn't use the installed php? what's wrong?
+### My apache2 doesn't use the installed php? what's wrong?
+
+Keywords: phpinfo, apache2, extension, module, apxs
 
 It means your apache2 loads the wrong (or system built-in) php. you have to modify your apache config to load the desired php module. please be sure to install your php with `+apxs=...` variant, phpbrew should enable your apache2 php module automatically.
 
