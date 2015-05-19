@@ -298,3 +298,14 @@ ls -l /usr/lib/apache2/modules
 Related issues:
 - extension shows in `phpinfo()` but not in `php -m` <https://github.com/phpbrew/phpbrew/issues/502>
 
+### `+apxs2=` doesn't work, the php apache2 module isn't compiled
+
+Apache 2.3+ requires you to load the environment variables before accessing the configurations from the `apxs2` binary. Hence, you need to run the command below to ensure apxs2 can read your apache2 config file:
+
+```
+source /etc/apache2/envvars
+apache2 -V
+phpbrew --debug install 5.5 +apxs2=$(which apxs2)
+```
+
+- http://log.axcoto.com/article/164442852
