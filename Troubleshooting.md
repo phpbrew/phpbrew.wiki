@@ -295,3 +295,6 @@ grep -r 'LoadModule php5_module' /etc/apache2
 ls -l /usr/lib/apache2/modules
 ```
 
+Related issues:
+- extension shows in `phpinfo()` but not in `php -m` <https://github.com/phpbrew/phpbrew/issues/502>
+
