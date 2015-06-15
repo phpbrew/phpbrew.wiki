@@ -16,13 +16,13 @@ The instructions below help you to get the things done.
 
 ### Mac OS X Requirement
 
-MacPorts users:
+#### MacPorts
 
 ```bash
 port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt re2c gettext openssl
 ```
 
-HomeBrew users:
+#### HomeBrew
 
 ```bash
 brew install automake autoconf curl pcre re2c mhash libtool icu4c gettext jpeg libxml2 mcrypt gmp libevent
