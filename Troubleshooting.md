@@ -320,3 +320,11 @@ phpbrew --debug install 5.5 +apxs2=$(which apxs2)
 ```
 
 - http://log.axcoto.com/article/164442852
+
+
+
+### Can't build php 5.2, what's wrong?
+
+Since php 5.2 should be dead already. If you still want/need to install php 5.2 (sorry for you) it won't be easy because most distro's build toolchains will offer trouble.
+
+<https://github.com/phpbrew/phpbrew/issues/492#issuecomment-111742848>
