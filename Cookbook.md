@@ -131,7 +131,7 @@ This will detect paths of freetype, libpng, libjpeg library and expand to the op
 
     --with-gd=$prefix --with-png-dir=$prefix --with-jpeg-dir=$prefix --with-freetype-dir=/opt/local --enable-gd-native-ttf
 
-If it shows references not found, you may speicify +gd variant with `shared` value. e.g.,
+If it shows references not found, you may specify +gd variant with `shared` value. e.g.,
 
     phpbrew install 5.4.12 +gd=shared
 
