@@ -145,7 +145,7 @@ To compile php with apache2 SAPI support:
 
 This will find your `apxs2` binary automatically.
 If you have different `apxs2` under different paths on your system, you may
-speicify apxs2 with the full path, for example if you need to compile your php with apache2 support (installed by Macports):
+specify apxs2 with the full path, for example if you need to compile your php with apache2 support (installed by Macports):
 
     phpbrew install 5.4.12 +apxs2=/opt/local/apache2/bin/apxs
 
