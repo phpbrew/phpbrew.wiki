@@ -319,6 +319,12 @@ For OSX users, you have to specify the prefix of your `Magick-config`. for me, i
 phpbrew --debug ext install imagick 3.1.2 -- --with-imagick=/opt/local
 ```
 
+### As an extension developer, I want to build a PHP with debug / zts support
+
+```sh
+$ phpbrew install --name 5.6-debug 5.6 +default +zts +debug
+```
+
 ### How to use with Lighttpd (Ubuntu)
 
 First, Lighttpd has to be installed via `sudo apt-get install lighttpd` or `sudo aptitude install lighttpd`.
