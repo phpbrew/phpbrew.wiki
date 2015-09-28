@@ -19,13 +19,13 @@ The instructions below help you to get the things done.
 #### MacPorts
 
 ```bash
-port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt re2c gettext openssl
+port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt bison re2c gettext openssl
 ```
 
 #### HomeBrew
 
 ```bash
-brew install automake autoconf curl pcre re2c mhash libtool icu4c gettext jpeg libxml2 mcrypt gmp libevent
+brew install automake autoconf curl pcre bison re2c mhash libtool icu4c gettext jpeg libxml2 mcrypt gmp libevent
 brew link icu4c
 ```
 
