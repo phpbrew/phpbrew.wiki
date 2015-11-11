@@ -25,8 +25,11 @@ port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt bison re
 #### HomeBrew
 
 ```bash
-brew install automake autoconf curl pcre bison re2c mhash libtool icu4c gettext jpeg libxml2 mcrypt gmp libevent
+xcode-select --install
+brew install automake autoconf curl pcre bison re2c mhash libtool icu4c gettext jpeg openssl libxml2 mcrypt gmp libevent
 brew link icu4c
+brew link --force openssl
+brew link --force libxml
 ```
 
 ### Ubuntu 13.04 & 14.04 Requirement
