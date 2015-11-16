@@ -308,15 +308,28 @@ phpbrew --debug ext install pecl_http 1.7.6 -- --with-http-curl-requests=/opt/lo
 
 For Debian and Ubuntu users `libmagickwand-*` packages are required:
 
-```
+```sh
 apt-get install libmagickwand-dev libmagickcore-dev
 phpbrew ext install imagick 
 ```
 
 For OSX users, you have to specify the prefix of your `Magick-config`. for me, it's `/opt/local/bin/Magick-config`, therefore I specify `/opt/local` as my configuration:
 
-```
+```sh
 phpbrew --debug ext install imagick 3.1.2 -- --with-imagick=/opt/local
+```
+
+If you use Debian Jessie you may encounter the following error:
+
+```sh
+checking ImageMagick MagickWand API configuration program... configure: error: not found. Please provide a path to MagickWand-config or Wand-config program.
+```
+
+The configure script only checks `/usr/bin` and `/usr/local/bin` for the binaries but Debian places them in `/usr/lib/x86_64-linux-gnu/ImageMagick-6.8.9/bin-Q16` (see https://packages.debian.org/search?searchon=contents&keywords=Wand-config&mode=path&suite=stable&arch=amd64). To allow the extension installer to find the binaries you should create two symlinks:
+
+```sh
+sudo ln -s /usr/lib/x86_64-linux-gnu/ImageMagick-6.8.9/bin-Q16/MagickWand-config /usr/bin/
+sudo ln -s /usr/lib/x86_64-linux-gnu/ImageMagick-6.8.9/bin-Q16/Wand-config /usr/bin/
 ```
 
 ### As an extension developer, I want to build a PHP with debug / zts support
