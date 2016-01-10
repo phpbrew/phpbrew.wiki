@@ -84,6 +84,12 @@ yum install php php-devel php-pear bzip2-devel yum-utils bison re2c libmcrypt-de
 yum-builddep php
 ```
 
+To compile with `+apxs2`
+
+```
+yum install http-devel
+```
+
 ### Cent OS Requirement
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
