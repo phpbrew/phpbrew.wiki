@@ -63,7 +63,7 @@ And the `--purge` option will remove the whole directory of the extension direct
 phpbrew ext clean --purge opcache   # Delete whole extension source directory
 ```
 
-### Fedora 64 bits
+### Fedora 64-Bit
 
 Passing `-- --with-libdir=lib64` may be required in some cases. Ex:
 
