@@ -232,10 +232,11 @@ Install system-wide php(s):
 
 Now your php(s) will be installed under the /opt/phpbrew path,
 To let your users can use php(s) built by phpbrew, you need to export 
-`PHPBREW_ROOT` environment in /etc/bashrc or in /etc/profile.d/phpbrew for bash
+`PHPBREW_ROOT` and `PHPBREW_HOME` environment in /etc/bashrc or in /etc/profile.d/phpbrew for bash
 users, before they load the phpbrew/bashrc file.
 
     export PHPBREW_ROOT=/opt/phpbrew
+    export PHPBREW_HOME=/opt/phpbrew
     source /opt/phpbrew/bashrc
 
 To keep system's safety, please use `root` to install php(s).
