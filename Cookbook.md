@@ -221,6 +221,7 @@ Now export phpbrew paths to your desired paths,
 edit your ~/.phpbrew/init
 
     export PHPBREW_ROOT=/opt/phpbrew
+    export PHPBREW_HOME=/opt/phpbrew
 
 Source your phpbrew bashrc
 
