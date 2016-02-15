@@ -328,3 +328,20 @@ phpbrew --debug install 5.5 +apxs2=$(which apxs2)
 Since php 5.2 should be dead already. If you still want/need to install php 5.2 (sorry for you) it won't be easy because most distro's build toolchains will offer trouble.
 
 <https://github.com/phpbrew/phpbrew/issues/492#issuecomment-111742848>
+
+### I cannot install extension X with PHP 7
+When installing extensions like [memcached](https://github.com/php-memcached-dev/php-memcached/) or [redis](https://github.com/phpredis/phpredis/) with php 7.x, compilation fails if with
+```
+./common.h:3:10: fatal error: 'ext/standard/php_smart_str.h' file not found
+#include <ext/standard/php_smart_str.h>
+```
+if you use
+`phpbrew ext install redis` or `phpbrew ext install memcached`.
+Mainly, that's because the maintainers decided to keep php 7.x compatible version on a branch different than master. This can be the problem with other extensions as well.
+
+You can install them by [pointing extension installer to particular repository and branch](https://github.com/phpbrew/phpbrew/wiki/Extension-Installer) like:
+`phpbrew ext install <repository_address> <branch_name>`
+
+As for the time of writing this, redis or memcached can be installed with:
+* `phpbrew ext install https://github.com/phpredis/phpredis php7`
+* `phpbrew ext install https://github.com/php-memcached-dev/php-memcached php7 -- --disable-memcached-sasl`
