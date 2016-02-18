@@ -340,6 +340,15 @@ sudo ln -s /usr/lib/x86_64-linux-gnu/ImageMagick-6.8.9/bin-Q16/Wand-config /usr/
 $ phpbrew install --name 5.6-debug 5.6 +default +zts +debug
 ```
 
+
+### Installing bash completion support
+
+You can get the generated bash completion script from GitHub or you can generate one yourself:
+
+```sh
+cd /usr/local/share/bash-completion/completions && curl -O https://raw.githubusercontent.com/phpbrew/phpbrew/master/completion/bash/_phpbrew
+```
+
 ### How to use with Lighttpd (Ubuntu)
 
 First, Lighttpd has to be installed via `sudo apt-get install lighttpd` or `sudo aptitude install lighttpd`.
