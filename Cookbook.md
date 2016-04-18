@@ -23,7 +23,8 @@ phpbrew install 5.5.17 +intl+icu
 And you can inherit the variants and install as a different build by adding the `--alias` option:
 
 ```
-phpbrew install --like php-5.5.17 --as php-5.5.17-debug 5.5.17 +debug
+phpbrew install 5.5.17 like php-5.5.17-default as php-5.5.17-debug +debug
+phpbrew --debug install 7.0.5 like 7.0.5-debug as aaa
 ```
 
 Switch between the different builds:
