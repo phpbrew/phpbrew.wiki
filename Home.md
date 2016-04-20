@@ -2,17 +2,17 @@
 
 #### For Users
 
-[[Requirement]]
+[[Requirement]] - install phpbrew requirement before use.
 
-[[Cookbook]]
+[[Cookbook]] - phpbrew cookbook, the missing recipes!
 
 [[TroubleShooting]]
 
-[[Setting up Configuration]]
+[[Setting up Configuration]] - the global configuration file.
 
-[[Extension Installer]]
+[[Extension Installer]] - install extension without pain!
 
-[[Semantic Install]]
+[[Semantic Install]] - speak to phpbrew
 
 [[Using .phpbrewrc files]]
 
