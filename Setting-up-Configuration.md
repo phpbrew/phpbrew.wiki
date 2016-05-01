@@ -3,7 +3,7 @@ With the YAML config file you can do the following things:
 * Add custom virtual variants feature
 * Add presets of extensions
 
-# Adding YAML config file
+## Adding YAML config file
 
 You can simply go editing the `~/.phpbrew/config.yaml` and when you run `phpbrew install` it will load the config from the YAML config file. For example:
 
@@ -23,7 +23,7 @@ phpbrew init --config=config.yaml
 
 The `--config` option copies the given yaml config file into `~/.phpbrew/config.yaml`.
 
-# The YAML Configuration File
+## The YAML Configuration File
 
 And here is the sample YAML config file:
 
