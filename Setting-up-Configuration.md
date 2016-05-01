@@ -56,11 +56,11 @@ extensions:
         xdebug: stable
 ```
 
-# Custom virtual variants feature
+## Custom virtual variants feature
 
 The virtual variants are defined in the config file (see _variants_ in the config example above) and can overwrite the default configuration of the features (see _gd_ in the config example above), these config is only used if you call the custom virtual variant.
 
-# Presets of extensions
+## Presets of extensions
 
 Similar to the virtual variants you can define virtual extensions (see _extenions_ in the config example above). You can set also the version of the module.
 
