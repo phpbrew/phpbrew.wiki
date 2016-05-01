@@ -64,4 +64,4 @@ The virtual variants are defined in the config file (see _variants_ in the confi
 
 Similar to the virtual variants you can define virtual extensions (see _extenions_ in the config example above). You can set also the version of the module.
 
-The can be called by using the following command: _phpbrew ext install +dev_
+The can be called by using the following command: `phpbrew ext install +dev`
