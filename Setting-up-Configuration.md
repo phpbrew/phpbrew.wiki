@@ -1,9 +1,9 @@
-With the yaml config file you can do the following things:
+With the YAML config file you can do the following things:
 
 * Add custom virtual variants feature
 * Add presets of extensions
 
-# YAML configuration file
+# The YAML Configuration File
 
 The yaml configuration file can be set by using the following command:
 
