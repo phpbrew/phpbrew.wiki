@@ -5,6 +5,10 @@ With the YAML config file you can do the following things:
 
 # Adding YAML config file
 
+You can simply go editing the `~/.phpbrew/config.yaml` and when you run `phpbrew install` it will load the config from the YAML config file. For example:
+
+    vim ~/.phpbrew/config.yaml
+
 The yaml configuration file can be set by using the following command (if you have predefined YAML config file):
 
 ```sh
