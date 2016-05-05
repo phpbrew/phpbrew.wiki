@@ -8,6 +8,8 @@
 
 [[TroubleShooting]]
 
+[[Variant Dependencies]] - A package dependency list for each variant
+
 [[Setting up Configuration]] - the global configuration file.
 
 [[Extension Installer]] - install extension without pain!
