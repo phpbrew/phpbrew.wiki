@@ -33,3 +33,13 @@ To release a minor version: (which is for new feature release, develop branch is
 To release a patch version: (which is for bug fixes release, bug fixes are on master branch)
 
     $ phprelease # bump patch version.
+
+### Updating Dependencies
+
+To update dependencies, you need to go back to the older php version to run composer:
+
+```sh
+phpbrew use 5.4.45
+composer update --prefer-source
+git commit composer.lock -m "Update dependencies"
+```
