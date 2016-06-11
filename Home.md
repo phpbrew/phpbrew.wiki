@@ -6,6 +6,8 @@
 
 [[Cookbook]] - phpbrew cookbook, the missing recipes!
 
+[[PHP7]] - php7 specific tricks
+
 [[TroubleShooting]]
 
 [[Variant Dependencies]] - A package dependency list for each variant
