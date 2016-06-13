@@ -19,7 +19,7 @@ directory is in:
 Before you install any PHP extension, you should set your current running php:
 
 ```bash
-$ phpbrew use php-5.5.6
+phpbrew use php-5.5.6
 ```
 
 Then run `ext install` to install the extensions
