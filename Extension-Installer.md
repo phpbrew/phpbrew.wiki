@@ -78,6 +78,17 @@ thus you can do this if you encountered some network issues:
 
     phpbrew ext install --download php_curl --http-proxy=... --http-proxy-auth=... apcu
 
+### Enabling Extension
+
+You can also install extension via PECL and enable it manually:
+
+```bash
+pecl install mongo
+phpbrew ext enable mongo
+```
+
+The `ext enable` command allows you to create a config {current php base}/var/db/{extension name}.ini
+to enable the extension.
 
 
 
