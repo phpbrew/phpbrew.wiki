@@ -17,6 +17,9 @@ phpbrew update
 # List available releases
 phpbrew known
 
+# List available variants
+phpbrew variants
+
 # Brew something out.
 # --debug and --stdout are useful for debugging if the configure script encountered some problems
 phpbrew --debug install --stdout 7.0 as 7.0-dev +default +intl -- # put your extra configure options here, e.g. --with-readline=...
