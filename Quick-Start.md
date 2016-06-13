@@ -20,9 +20,11 @@ phpbrew known
 # List available variants
 phpbrew variants
 
-# Brew something out.
-# --debug and --stdout are useful for debugging if the configure script encountered some problems
+# Let's brew something out.
 phpbrew --debug install --stdout 7.0 as 7.0-dev +default +intl -- # put your extra configure options here, e.g. --with-readline=...
+# --debug and --stdout are useful for debugging if the configure script encountered some problems
+# the first "7.0" will be expanded to 7.0.7 (the latest release) and 7.0-dev will be the build name that you use to switch versions.
+# extra configure option is optional.
 
 # Set 7.0-dev as default php and switch to it.
 phpbrew switch 7.0-dev
