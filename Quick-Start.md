@@ -2,7 +2,7 @@ If you're impatient, you can follow the following steps to get things ready.
 
 **BE SURE TO INSTALL THE REQUIRED PACKAGES**
 
-```bash
+```sh
 phpbrew init
 
 # I assume you're using bash
