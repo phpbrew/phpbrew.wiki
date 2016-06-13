@@ -4,6 +4,8 @@
 
 [[Requirement]] - install phpbrew requirement before use.
 
+[[Quick Start]]
+
 [[Cookbook]] - phpbrew cookbook, the missing recipes!
 
 [[PHP7]] - php7 specific tricks
