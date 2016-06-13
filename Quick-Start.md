@@ -6,7 +6,7 @@ If you're impatient, you can follow the following steps to get things ready.
 phpbrew init
 
 # I assume you're using bash
-echo '[[ -e ~/.phpbrew/bashrc ]] && source ~/.phpbrew/bashrc' >> ~/.bashrc
+echo "[[ -e ~/.phpbrew/bashrc ]] && source ~/.phpbrew/bashrc" >> ~/.bashrc
 
 # For the first-time installation, you don't have phpbrew shell function yet.
 source ~/.phpbrew/bashrc
