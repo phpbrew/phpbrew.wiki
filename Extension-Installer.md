@@ -1,3 +1,89 @@
+By using phpbrew, you can also install PHP extension with ease, either the
+extensions shipped with PHP source code or even from PECL.
+
+If the extension directory is found in PHP source, PHPBrew automatically switch into
+the PHP source directory and install the extension.
+
+If the extension directory is not found in PHP source, PHPBrew fetch the extension
+package from PECL <http://pecl.php.net>.
+
+PHPBrew also creates extension config to enable the installed extension, so you
+don't need to write the config file to enable it by hands. The extension config
+directory is in:
+
+    ~/.phpbrew/php/{build name}/var/db
+
+
+### Installing Extension - The Most Simple Way
+
+Before you install any PHP extension, you should set your current running php:
+
+```bash
+$ phpbrew use php-5.5.6
+```
+
+Then run `ext install` to install the extensions
+
+```bash
+$ phpbrew ext install apcu
+$ phpbrew ext install memcache
+```
+
+### Installing Extension With Stability
+
+To install extensions with stability tag:
+
+```bash
+$ phpbrew ext install xdebug stable
+$ phpbrew ext install xdebug latest
+$ phpbrew ext install xdebug beta
+```
+
+To install extensions with version name:
+
+```bash
+$ phpbrew ext install xdebug 2.0.1
+```
+
+### Install extensions with customized options:
+
+```bash
+$ phpbrew ext install yaml -- --with-yaml=/opt/local
+```
+
+### Installing Extension from GitHub
+
+The special prefix `github:` tells phpbrew to get the extension repository from
+`php-memcached-dev/phpmemcached` and branch `php7`
+
+```bash
+$ phpbrew ext install github:php-memcached-dev/php-memcached php7 -- --disable-memcached-sasl
+```
+
+### Installing Extension with specific downloader
+
+Right now, phpbrew supports 4 different downloader implementation:
+
+- `php_curl` - download files using the built-in php curl extension.
+- `php_stream` - download files using the built-in php stream wrapper.
+- `curl`
+- `wget`
+
+It's possible to replace the default downloader with your preference:
+
+    phpbrew ext install --downloader php_curl apcu
+
+The curl php extension based downloader supports User-Agent and Proxy Settings,
+thus you can do this if you encountered some network issues:
+
+    phpbrew ext install --download php_curl --http-proxy=... --http-proxy-auth=... apcu
+
+
+
+
+
+
+
 To show the information of an extension, simply run `ext show` command:
 
 ```
