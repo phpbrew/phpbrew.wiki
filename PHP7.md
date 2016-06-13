@@ -2,10 +2,13 @@ Here are some commonly used commands for installing extension under php7.
 
 ### Install from PECL
 
+Some extensions now support php7 in the stable versions:
+
 ```sh
 phpbrew ext install apcu stable
 phpbrew ext install xdebug stable
 phpbrew ext install memcached stable
+phpbrew ext install redis stable
 ```
 
 ### Install from GitHub
