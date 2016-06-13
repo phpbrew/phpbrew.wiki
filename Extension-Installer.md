@@ -25,9 +25,19 @@ $ phpbrew use php-5.5.6
 Then run `ext install` to install the extensions
 
 ```bash
-$ phpbrew ext install apcu
-$ phpbrew ext install memcache
+phpbrew ext install apcu 4.0.11
+phpbrew ext install memcached 1.0.2
+phpbrew ext install xdebug 1.3.2
 ```
+
+Please note that you need to specify the extension version to support php5/php7, in this case, 
+apcu 4.0.11 and memcached 1.0.2 are required for php5.6.
+
+See also:
+
+- <https://pecl.php.net/package/apcu>
+- <https://pecl.php.net/package/xdebug>
+- <https://pecl.php.net/package/memcached> 
 
 ### Installing Extension With Stability
 
@@ -93,11 +103,13 @@ to enable the extension.
 
 
 
+### Showing extension config options
 
+To see if there are some configure options to build the extension, you can use
+the `ext show` command. Please note that the `show` command only works for
+built-in extensions:
 
-To show the information of an extension, simply run `ext show` command:
-
-```
+```bash
 phpbrew ext show gmp
 ```
 
