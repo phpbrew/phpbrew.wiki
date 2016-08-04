@@ -97,7 +97,11 @@ yum install http-devel
 Cent OS requirement setup
 
 ```bash
-sudo rpm -Uvh http://repo.webtatic.com/yum/centos/5/latest.rpm
+# CentOS/RHEL 7.x:
+sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
+
+# CentOS/RHEL 6.x:
+sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
 
 # If you don't have php
 sudo yum install --enablerepo=webtatic php php-xml
