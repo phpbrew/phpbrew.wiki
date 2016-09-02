@@ -12,7 +12,7 @@ The instructions below help you to get the things done.
 
 * PHP5.3+
 * curl
-* gcc, binutil, autoconf, libxml, zlib, readline
+* gcc, binutils, autoconf, libxml, zlib, readline
 
 ### Mac OS X Requirement
 
