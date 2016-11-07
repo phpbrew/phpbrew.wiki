@@ -111,3 +111,19 @@ sudo yum install --enablerepo=rpmforge re2c libmhash
 ```
 
 Reference: http://matome.naver.jp/odai/2133887830324055901
+
+### openSUSE Tumbleweed
+
+For default and fpm variant installation:
+
+```bash
+sudo zypper in -y -t pattern devel_basis 
+sudo zyyper in -y libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
+sudo zypper in -y php7 php7-phar php7-curl php7-openssl
+```
+
+To install
+
+```bash
+phpbrew install 7.0 +default +fpm -- --with-libdir=lib64
+```
