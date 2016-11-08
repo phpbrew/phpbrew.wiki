@@ -125,7 +125,6 @@ For default and fpm variant installation:
 ```bash
 sudo zypper in -y -t pattern devel_basis 
 sudo zyyper in -y libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
-sudo zypper in -y php7 php7-phar php7-curl php7-openssl
 ```
 
 To install
