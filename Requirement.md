@@ -124,7 +124,7 @@ For default and fpm variant installation:
 
 ```bash
 sudo zypper in -y -t pattern devel_basis 
-sudo zyyper in -y libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
+sudo zypper in -y libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
 ```
 
 To install
