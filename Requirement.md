@@ -114,6 +114,12 @@ Reference: http://matome.naver.jp/odai/2133887830324055901
 
 ### openSUSE Tumbleweed
 
+Before you start phpbrew installation:
+
+```bash
+sudo zypper in -y php7 php7-phar php7-curl php7-openssl
+```
+
 For default and fpm variant installation:
 
 ```bash
