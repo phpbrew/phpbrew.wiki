@@ -76,11 +76,11 @@ apt-get install postgresql postgresql-client postgresql-contrib
 ```
 
 
-### Fedora Requirement
+### Fedora/CentOS Requirements
 
 ```bash
 yum install make automake gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
-yum install php php-devel php-pear bzip2-devel yum-utils bison re2c libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel
+yum install php php-devel php-pear bzip2-devel yum-utils bison re2c libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel
 yum-builddep php
 ```
 
@@ -90,11 +90,11 @@ To compile with `+apxs2`
 yum install http-devel
 ```
 
-### Cent OS Requirement
+### CentOS Requirement
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
-Cent OS requirement setup
+CentOS package requirements are the same as Fedora
 
 ```bash
 # CentOS/RHEL 7.x:
