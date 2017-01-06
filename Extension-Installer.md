@@ -179,3 +179,13 @@ Passing `-- --with-libdir=lib64` may be required in some cases. Ex:
 ```
 phpbrew ext install ldap -- --with-libdir=lib64
 ```
+
+
+## Cookbooks
+
+### Installing common extensions for PHP 5.x
+
+```sh
+phpbrew ext install apcu 4.0.11
+phpbrew ext install yaml 1.3.0
+```
