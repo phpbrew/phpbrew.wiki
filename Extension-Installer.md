@@ -157,7 +157,7 @@ phpbrew --debug ext install https://github.com/c9s/cssmin.git
 To list the installed / loaded extension:
 
 ```
-phpbrew --debug ext --show-options --show-path
+phpbrew  ext --show-options --show-path
 ```
 
 To clean up the source diretory:
