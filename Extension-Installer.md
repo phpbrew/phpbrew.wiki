@@ -150,7 +150,7 @@ phpbrew ext install https://github.com/c9s/cssmin.git
 To see more detailed output of the installation, you may add `--debug` option to the command
 
 ```
-phpbrew ext install https://github.com/c9s/cssmin.git
+phpbrew --debug ext install https://github.com/c9s/cssmin.git
 ```
 
 
