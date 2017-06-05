@@ -10,7 +10,7 @@ Now initialize your phpbrew bashrc for root:
 
     phpbrew init
 
-Now export phpbrew paths to your desired paths, edit your ~/.phpbrew/init
+Now export phpbrew paths to your desired paths, edit your ~/.phpbrew/bashrc
 
     export PHPBREW_ROOT=/opt/phpbrew      # php dist files and build files are stored here
     export PHPBREW_HOME=/root/.phpbrew    # your configuration files.
