@@ -87,7 +87,7 @@ yum-builddep php
 To compile with `+apxs2`
 
 ```
-yum install http-devel
+yum install httpd-devel
 ```
 
 ### CentOS Requirement
