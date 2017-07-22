@@ -23,7 +23,7 @@ Now install system-wide php(s):
 
     phpbrew install php-5.4.5 +default +dbs
 
-Now your php(s) will be installed under the /opt/phpbrew path, To allow your system users to use php(s) built by phpbrew, you need to export PHPBREW_ROOT and PHPBREW_HOME environment in /etc/bashrc or in /etc/profile.d/phpbrew for bash users, before they load the phpbrew/bashrc file.
+Now your php(s) will be installed under the /opt/phpbrew path, to allow your system users to use php(s) built by phpbrew, you need to export PHPBREW_ROOT and PHPBREW_HOME environment in /etc/bashrc or in /etc/profile.d/phpbrew for bash users, before they load the phpbrew/bashrc file.
 
     export PHPBREW_ROOT=/opt/phpbrew
     export PHPBREW_HOME=$HOME/.phpbrew
