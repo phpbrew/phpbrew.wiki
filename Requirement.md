@@ -1,12 +1,13 @@
 The requirements are for you to run phpbrew and build your PHP. to build your PHP, you need a lot of libraries installed on your system.
 
-The instructions below help you to get the things done.
+The instructions below help you to get the things done. Please notice this document may not apply to the versions still under developing, and you may need install some libraries which are not listed here for certain extension.
 
 ### Platform support
 
 * Mac OS 10.5+
 * Ubuntu
 * Debian
+* REHL / CentOS
 
 ### Dependencies
 
