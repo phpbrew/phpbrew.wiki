@@ -33,11 +33,13 @@ brew link --force openssl
 brew link --force libxml2
 ```
 
-### Ubuntu 13.04 & 14.04 Requirement
+### Ubuntu Requirement
+
+#### Ubuntu 13.04 & 14.04
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
-#### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
+##### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
 
 We'd suggest you to install the requirement below to avoid configure failure.
 
@@ -52,7 +54,7 @@ apt-get install -y libmhash-dev libmhash2
 apt-get install -y libmcrypt-dev libmcrypt4
 ```
 
-#### Install Minimum Requirement (pure php without default variant)
+##### Install Minimum Requirement (pure php without default variant)
 
 **FOR ADVANCED USERS**
 
@@ -62,7 +64,7 @@ apt-get install -y php5 php5-dev php-pear autoconf automake curl libcurl3-openss
 ```
 
 
-#### Database-Related Requirement
+##### Database-Related Requirement
 
 With MySQL:
 
@@ -75,7 +77,12 @@ With PostgreSQL:
 ```bash
 apt-get install postgresql postgresql-client postgresql-contrib
 ```
+#### Ubuntu 16.04
 
+```bash
+apt install php7.0 php7.0-curl php7.0-json php7.0-cgi
+apt install php7.0-fpm autoconf automake libxml2-dev libcurl4-openssl-dev libssl-dev openssl gettext libicu-dev libmcrypt-dev libmcrypt4 libbz2-dev libreadline-dev gettext build-essential libmhash-dev libmhash2 libicu-dev libxslt-dev
+```
 
 ### Fedora/CentOS Requirements
 
