@@ -200,6 +200,10 @@ If you need to compile the openssl as a shared library:
 
     phpbrew install 5.4.12 +openssl=shared
 
+On 64 bit Fedora systems it is necessary to use the `--with-libdir` flag to locate the library:
+
+    phpbrew install 5.4.12 +openssl=shared -- with-libdir=lib64
+
 ### Compile php with extra options
 
 If you want to use extra configure options, which are not included in phpbrew variants,
