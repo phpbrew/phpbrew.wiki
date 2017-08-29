@@ -63,7 +63,7 @@ Extensions and PEAR packages for PHP 5.4.17
     which phpunit
         /Users/<username>/.phpbrew/php/php-5.4.17/bin/phpunit
 
-###Troubleshooting when `phpbrew` didn't enable the extension
+### Troubleshooting when `phpbrew` didn't enable the extension
 Open the `php.ini` of the specific PHP version (e.g. `/Users/<username>/.phpbrew/php/php-5.5.0/etc/php.ini`) and add the following lines manually to it.
 
     extension_dir = "/Users/<username>/.phpbrew/php/php-5.5.0/lib/php/extensions/no-debug-non-zts-20121212"
@@ -74,14 +74,14 @@ Open the `php.ini` of the specific PHP version (e.g. `/Users/<username>/.phpbrew
     
 Check extension availability with `php -m`.
 
-###Enable autocompletion for `zsh` 
+### Enable autocompletion for `zsh` 
 This comes in quite handy when switching the PHP versions, without having to do a `phpbrew list` lookup to get the actual installed ones, as the installed ones will get suggested via autocompletion.
 
     cd /usr/local/share/zsh-completions
     curl -O https://raw.github.com/c9s/phpbrew/master/completion/zsh/_phpbrew
     source ~/.zshrc
 
-###Drawback of `phpbrew switch <php-version>`
+### Drawback of `phpbrew switch <php-version>`
 The activation of the apxs PHP module via the `LoadModule` statement has to be done manually in `/private/etc/apache2/httpd.conf`, and afterwards the Apache webserver needs to be restarted.
 
     LoadModule php5_module libexec/apache2/libphp5.5.0.so
