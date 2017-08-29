@@ -88,7 +88,7 @@ The activation of the apxs PHP module via the `LoadModule` statement has to be d
     #LoadModule php5_module libexec/apache2/libphp5.4.17.so
     #LoadModule php5_module libexec/apache2/libphp5.3.27.so
 
-###Removal of the former homebrew-php installation
+### Removal of the former homebrew-php installation
 
 Remove the PHP related brew formulars and taps™. 
 
