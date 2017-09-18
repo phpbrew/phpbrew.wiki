@@ -183,6 +183,9 @@ You can simply uncomment/comment it to enable the php5
 apache module you needed, after modifying it, remember
 to restart your apache http server. :)
 
+Also, make sure that Apache is configured to handle PHP files using the module:
+
+    AddType application/x-httpd-php .php
 
 ### OpenSSL support
 
