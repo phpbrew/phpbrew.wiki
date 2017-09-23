@@ -80,8 +80,30 @@ apt-get install postgresql postgresql-client postgresql-contrib
 #### Ubuntu 16.04
 
 ```bash
-apt install php7.0 php7.0-curl php7.0-json php7.0-cgi
-apt install php7.0-fpm autoconf automake libxml2-dev libcurl4-openssl-dev libssl-dev openssl gettext libicu-dev libmcrypt-dev libmcrypt4 libbz2-dev libreadline-dev gettext build-essential libmhash-dev libmhash2 libicu-dev libxslt-dev
+apt install \
+  php7.0 \
+  php7.0-curl \
+  php7.0-json \
+  php7.0-cgi \
+  php7.0-fpm \
+  autoconf \
+  automake \
+  libxml2-dev \
+  libcurl4-openssl-dev \
+  libssl-dev \
+  openssl \
+  gettext \
+  libicu-dev \
+  libmcrypt-dev \
+  libmcrypt4 \
+  libbz2-dev \
+  libreadline-dev \
+  gettext \
+  build-essential \
+  libmhash-dev \
+  libmhash2 \
+  libicu-dev \
+  libxslt1-dev
 ```
 
 ### Fedora/CentOS Requirements
