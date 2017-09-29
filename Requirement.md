@@ -98,11 +98,9 @@ apt install \
   libmcrypt4 \
   libbz2-dev \
   libreadline-dev \
-  gettext \
   build-essential \
   libmhash-dev \
   libmhash2 \
-  libicu-dev \
   libxslt1-dev
 ```
 
