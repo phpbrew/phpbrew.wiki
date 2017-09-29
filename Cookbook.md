@@ -138,6 +138,16 @@ If it shows references not found, you may specify +gd variant with `shared` valu
 
 The command above compiles your gd extension into gd.so (shared library)
 
+### How to install the IMAP extension?
+
+First, install its dependencies (this should work for a pretty wide range of Ubuntu versions):
+
+    sudo apt install libc-client2007e libc-client2007e-dev libkrb5-dev
+
+Then install the extension itself:
+
+    phpbrew ext install imap -- --with-imap-ssl --with-kerberos
+
 ### Apache2 support
 
 To compile php with apache2 SAPI support:
