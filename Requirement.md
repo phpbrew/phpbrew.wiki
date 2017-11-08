@@ -1,6 +1,6 @@
-The requirements are for you to run phpbrew and build your PHP. to build your PHP, you need a lot of libraries installed on your system.
+These requirements are for you to run phpbrew and build your PHP. To build your PHP, you need a lot of libraries installed on your system.
 
-The instructions below help you to get the things done. Please notice this document may not apply to the versions still under developing, and you may need install some libraries which are not listed here for certain extension.
+The instructions below help you to get things done. Please note that this document may not apply to the versions still under development, and you may need to install some libraries which are not listed here for certain extensions.
 
 ### Platform support
 
