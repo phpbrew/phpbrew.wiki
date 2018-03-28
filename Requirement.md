@@ -7,7 +7,7 @@ The instructions below help you to get things done. Please note that this docume
 * Mac OS 10.5+
 * Ubuntu
 * Debian
-* REHL / CentOS
+* RHEL / CentOS
 
 ### Dependencies
 
