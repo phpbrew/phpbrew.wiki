@@ -4,6 +4,14 @@ For instance, I have a project which only works with PHP 5.3, and I want PHP 5.3
 ```
 $ echo 'phpbrew use 5.3.29' > ~/Projects/my-legacy-project/.phpbrewrc
 ```
+
+Then, I make sure `PHPBREW_RC_ENABLE` is set. I usually add it to my `~/.bashrc` just before sourcing `~/.phpbrew/bashrc`:
+
+```bash
+export PHPBREW_RC_ENABLE=1
+source ~/.phpbrew/bashrc
+```
+
 Given that the required version of PHP is already installed, when I enter the project's directory, the PHP version is automatically switched:
 ```
 $ cd ~/Projects/my-legacy-project
