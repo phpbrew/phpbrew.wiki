@@ -2,22 +2,22 @@ These requirements are for you to run phpbrew and build your PHP. To build your 
 
 The instructions below help you to get things done. Please note that this document may not apply to the versions still under development, and you may need to install some libraries which are not listed here for certain extensions.
 
-### Platform support
+## Platform support
 
 * Mac OS 10.5+
 * Ubuntu
 * Debian
 * RHEL / CentOS
 
-### Dependencies
+## Dependencies
 
 * PHP5.3+
 * curl
 * gcc, binutils, autoconf, libxml, zlib, readline
 
-### Mac OS X Requirement
+## Mac OS X Requirement
 
-#### MacPorts
+### MacPorts
 
 If you're running PHP5 as the system PHP:
 
@@ -31,7 +31,7 @@ If you're running PHP7 as the system PHP:
 port install curl automake autoconf icu depof:php72 depof:php72-gd mcrypt bison re2c gettext openssl
 ```
 
-#### HomeBrew
+### HomeBrew
 
 ```bash
 xcode-select --install
@@ -41,13 +41,13 @@ brew link --force openssl
 brew link --force libxml2
 ```
 
-### Ubuntu Requirement
+## Ubuntu Requirement
 
-#### Ubuntu 13.04 & 14.04
+### Ubuntu 13.04 & 14.04
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
-##### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
+#### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
 
 We'd suggest you to install the requirement below to avoid configure failure.
 
@@ -62,7 +62,7 @@ apt-get install -y libmhash-dev libmhash2
 apt-get install -y libmcrypt-dev libmcrypt4
 ```
 
-##### Install Minimum Requirement (pure php without default variant)
+#### Install Minimum Requirement (pure php without default variant)
 
 **FOR ADVANCED USERS**
 
@@ -72,7 +72,7 @@ apt-get install -y php5 php5-dev php-pear autoconf automake curl libcurl3-openss
 ```
 
 
-##### Database-Related Requirement
+#### Database-Related Requirement
 
 With MySQL:
 
@@ -85,7 +85,8 @@ With PostgreSQL:
 ```bash
 apt-get install postgresql postgresql-client postgresql-contrib
 ```
-#### Ubuntu 16.04
+
+### Ubuntu 16.04
 
 ```bash
 apt install \
@@ -112,7 +113,7 @@ apt install \
   libxslt1-dev
 ```
 
-### Fedora/CentOS Requirements
+## Fedora/CentOS Requirements
 
 ```bash
 yum install make automake gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
@@ -126,7 +127,7 @@ To compile with `+apxs2`
 yum install httpd-devel
 ```
 
-### CentOS Requirement
+## CentOS Requirement
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
 
@@ -148,7 +149,7 @@ sudo yum install --enablerepo=rpmforge re2c libmhash
 
 Reference: http://matome.naver.jp/odai/2133887830324055901
 
-### openSUSE Tumbleweed
+## openSUSE Tumbleweed
 
 Before you start phpbrew installation:
 
