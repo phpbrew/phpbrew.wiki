@@ -19,8 +19,16 @@ The instructions below help you to get things done. Please note that this docume
 
 #### MacPorts
 
+If you're running PHP5 as the system PHP:
+
 ```bash
 port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt bison re2c gettext openssl
+```
+
+If you're running PHP7 as the system PHP:
+
+```
+port install curl automake autoconf icu depof:php72 depof:php72-gd mcrypt bison re2c gettext openssl
 ```
 
 #### HomeBrew
