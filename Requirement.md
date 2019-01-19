@@ -46,7 +46,17 @@ brew link --force libxml2
 ### Ubuntu 18.04
 
 To find the build dependencies of PHP, you can do:
+
+add the source section in the source.list:
+
+```sh
+vim /etc/apt/sources.list # uncomment the deb-src lines
+apt-get update # update the package index
 ```
+
+then use apt-rdepends to see the build dependencies:
+
+```sh
 apt-get install -y apt-rdepends
 apt-rdepends --build-depends php7.2
 ```
