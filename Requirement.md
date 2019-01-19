@@ -45,6 +45,25 @@ brew link --force libxml2
 
 ### Ubuntu 18.04
 
+```sh
+apt-get install -y php7.2 php7.2-cli
+apt-get install -y build-essential autoconf automake autotools-dev re2c
+apt-get install -y  \
+  libxml2 libxml2-dev \
+  libssl-dev openssl \
+  gettext \
+  libicu-dev \
+  libmcrypt-dev libmcrypt4 \
+  libmhash-dev libmhash2 \
+  libfreetype6 libfreetype6-dev \
+  libgd-dev libgd3 \
+  libpng-dev libpng16-16 \
+  libjpeg-dev libjpeg8-dev libjpeg8 \
+  libxpm4 libltdl7 libltdl-dev
+```
+
+
+
 To install the build dependencies for php7.2 in ubuntu, you can do:
 
 add the source section in the source.list:
