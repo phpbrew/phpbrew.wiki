@@ -54,7 +54,13 @@ vim /etc/apt/sources.list # uncomment the deb-src lines
 apt-get update # update the package index
 ```
 
-then use apt-rdepends to see the build dependencies:
+then install the build dependencies for building php7.2
+
+```sh
+apt-get build-dep -y php7.2
+```
+
+if you only want to see the dependencies, you use apt-rdepends to see the build dependencies:
 
 ```sh
 apt-get install -y apt-rdepends
