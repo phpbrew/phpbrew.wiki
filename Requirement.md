@@ -43,6 +43,14 @@ brew link --force libxml2
 
 ## Ubuntu Requirement
 
+### Ubuntu 18.04
+
+To find the build dependencies of PHP, you can do:
+```
+apt-get install -y apt-rdepends
+apt-rdepends --build-depends php7.2
+```
+
 ### Ubuntu 13.04 & 14.04
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
