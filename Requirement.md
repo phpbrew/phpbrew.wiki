@@ -59,7 +59,7 @@ apt-get install -y  \
   libgd-dev libgd3 \
   libpng-dev libpng16-16 \
   libjpeg-dev libjpeg8-dev libjpeg8 \
-  libxpm4 libltdl7 libltdl-dev
+  libxpm4 libltdl7 libltdl-dev libreadline-dev
 ```
 
 
