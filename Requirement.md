@@ -51,6 +51,7 @@ apt-get install -y build-essential autoconf automake autotools-dev re2c
 apt-get install -y  \
   libxml2 libxml2-dev \
   libssl-dev openssl \
+  libbz2-dev \
   gettext \
   libicu-dev \
   libmcrypt-dev libmcrypt4 \
