@@ -41,7 +41,9 @@ brew link --force openssl
 brew link --force libxml2
 ```
 
-## Ubuntu Requirement
+## Ubuntu Requirements
+
+The following requirements will satisfy the `+neutral` variant.
 
 ### Ubuntu 18.04
 
