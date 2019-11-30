@@ -21,21 +21,21 @@ The instructions below help you to get things done. Please note that this docume
 
 If you're running PHP5 as the system PHP:
 
-```bash
-port install curl automake autoconf icu depof:php5 depof:php5-gd mcrypt bison re2c gettext openssl
+```
+port install curl icu depof:php5 depof:php5-gd mcrypt gettext openssl
 ```
 
 If you're running PHP7 as the system PHP:
 
 ```
-port install curl automake autoconf icu depof:php72 depof:php72-gd mcrypt bison re2c gettext openssl
+port install curl icu depof:php72 depof:php72-gd mcrypt gettext openssl
 ```
 
 ### HomeBrew
 
-```bash
+```
 xcode-select --install
-brew install automake autoconf curl pcre bison re2c mhash libtool icu4c gettext jpeg openssl libxml2 mcrypt gmp libevent
+brew install curl pcre mhash libtool icu4c gettext jpeg openssl libxml2 mcrypt gmp libevent
 brew link icu4c
 brew link --force openssl
 brew link --force libxml2
@@ -48,7 +48,7 @@ The following requirements will satisfy the `+neutral` variant.
 ### Ubuntu 18.04
 
 ```sh
-apt-get install -y \
+apt-get install \
   build-essential \
   libbz2-dev \
   libreadline-dev \
@@ -71,8 +71,8 @@ Notes:
 
 ### Ubuntu 16.04
 
-```bash
-apt-get install -y \
+```
+apt-get install \
   build-essential \
   libbz2-dev \
   libreadline-dev \
@@ -84,76 +84,28 @@ apt-get install -y \
   pkg-config
 ```
 
-To install the build dependencies for php7.2 in ubuntu, you can do:
+### Ubuntu 14.04 and older
 
-add the source section in the source.list:
+**Please note that you need to disable the Suhosin patch to run PHPBrew.**
 
-```sh
-vim /etc/apt/sources.list # uncomment the deb-src lines
-apt-get update # update the package index
 ```
-
-then install the build dependencies for building php7.2
-
-```sh
-apt-get build-dep -y php7.2
-```
-
-if you only want to see the dependencies, you use apt-rdepends to see the build dependencies:
-
-```sh
-apt-get install -y apt-rdepends
-apt-rdepends --build-depends php7.2
-```
-
-### Ubuntu 13.04 & 14.04
-
-**Please note that you need to disable suhosin patch to run phpbrew.**
-
-#### Install Medium Requirement (+gd +openssl +gettext +mhash +mcrypt +icu)
-
-We'd suggest you to install the requirement below to avoid configure failure.
-
-```bash
-apt-get build-dep php5
-apt-get install -y php5 php5-dev php-pear autoconf automake curl libcurl3-openssl-dev build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev libreadline-dev
-apt-get install -y libfreetype6 libfreetype6-dev libpng12-0 libpng12-dev libjpeg-dev libjpeg8-dev libjpeg8  libgd-dev libgd3 libxpm4 libltdl7 libltdl-dev
-apt-get install -y libssl-dev openssl
-apt-get install -y gettext libgettextpo-dev libgettextpo0
-apt-get install -y libicu-dev
-apt-get install -y libmhash-dev libmhash2
-apt-get install -y libmcrypt-dev libmcrypt4
-```
-
-#### Install Minimum Requirement (pure php without default variant)
-
-**FOR ADVANCED USERS**
-
-```bash
-apt-get build-dep php5
-apt-get install -y php5 php5-dev php-pear autoconf automake curl libcurl3-openssl-dev build-essential libxslt1-dev re2c libxml2 libxml2-dev php5-cli bison libbz2-dev libreadline-dev libicu-dev
-```
-
-
-#### Database-Related Requirement
-
-With MySQL:
-
-```bash
-apt-get install mysql-server mysql-client libmysqlclient-dev libmysqld-dev
-```
-
-With PostgreSQL:
-
-```bash
-apt-get install postgresql postgresql-client postgresql-contrib
+apt-get install \
+  build-essential \
+  libbz2-dev \
+  libreadline-dev \
+  libsqlite3-dev \
+  libssl-dev \
+  libxml2-dev \
+  libxslt1-dev \
+  php5-cli \
+  pkg-config
 ```
 
 ## Fedora/CentOS Requirements
 
-```bash
-yum install make automake gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
-yum install php php-devel php-pear bzip2-devel yum-utils bison re2c libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel libgsasl-devel openldap-devel
+```
+yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
+yum install php php-devel php-pear bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel libgsasl-devel openldap-devel
 yum-builddep php
 ```
 
@@ -169,7 +121,7 @@ yum install httpd-devel
 
 CentOS package requirements are the same as Fedora
 
-```bash
+```
 # CentOS/RHEL 7.x:
 sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 
@@ -180,7 +132,7 @@ sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
 sudo yum install --enablerepo=webtatic php php-xml
 wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.2-2.el5.rf.x86_64.rpm
 sudo rpm -Uvh rpmforge-release-0.5.2-2.el5.rf.x86_64.rpm
-sudo yum install --enablerepo=rpmforge re2c libmhash
+sudo yum install --enablerepo=rpmforge libmhash
 ```
 
 Reference: http://matome.naver.jp/odai/2133887830324055901
@@ -189,19 +141,47 @@ Reference: http://matome.naver.jp/odai/2133887830324055901
 
 Before you start phpbrew installation:
 
-```bash
-sudo zypper in -y php7 php7-phar php7-curl php7-openssl
+```
+sudo zypper in php7 php7-phar php7-curl php7-openssl
 ```
 
 For default and fpm variant installation:
 
-```bash
-sudo zypper in -y -t pattern devel_basis 
-sudo zypper in -y libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
+```
+sudo zypper in -t pattern devel_basis 
+sudo zypper in libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
 ```
 
 To install
 
-```bash
+```
 phpbrew install 7.0 +default +fpm -- --with-libdir=lib64
+```
+
+## Building development versions of PHP
+
+In order to be able to build PHP from an arbitrary source tree (e.g. from a git branch), an additional set of dependencies is needed.
+
+### Ubuntu
+
+```
+apt-get install autoconf bison re2c
+```
+
+## Fedora/CentOS
+
+```
+yum install autoconf bison re2c
+```
+
+### MacPorts
+
+```
+port install automake autoconf bison re2c
+```
+
+### HomeBrew
+
+```
+brew install automake autoconf bison re2c
 ```
