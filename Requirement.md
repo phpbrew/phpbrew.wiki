@@ -46,15 +46,39 @@ brew link --force libxml2
 ### Ubuntu 18.04
 
 ```sh
-apt-get install -y php7.2-cli
-apt-get install -y build-essential autoconf automake autotools-dev re2c
-apt-get install -y  \
+apt-get install -y \
+  build-essential \
   libbz2-dev \
-  libonig-dev \
   libreadline-dev \
+  libsqlite3-dev \
   libssl-dev \
   libxml2-dev \
   libxslt-dev \
+  php7.2-cli \
+  pkg-config
+```
+
+Notes:
+
+1. `build-essential` provides the toolchain needed for building PHP and extensions from the source.
+2. `libbz2-dev` is required for PHPBrew to be able to unpack PHP distribution archives.
+3. `libsqlite3-dev` is required since the SQLite3 extension is [enabled by default](https://www.php.net/manual/en/sqlite3.installation.php) since PHP 5.3.
+4. `libssl-dev` is required for PHPBrew to be able to download PHP distribution archives over HTTPS.
+5. `libxml2-dev` and `libxslt-dev` are required for PHPBrew to be able to parse PEAR package definitions in XML.
+6. `pkg-config` is required for the PHP build scripts to discover installed build dependencies.
+
+### Ubuntu 16.04
+
+```bash
+apt-get install -y \
+  build-essential \
+  libbz2-dev \
+  libreadline-dev \
+  libsqlite3-dev \
+  libssl-dev \
+  libxml2-dev \
+  libxslt1-dev \
+  php7.0-cli \
   pkg-config
 ```
 
@@ -78,21 +102,6 @@ if you only want to see the dependencies, you use apt-rdepends to see the build 
 ```sh
 apt-get install -y apt-rdepends
 apt-rdepends --build-depends php7.2
-```
-
-### Ubuntu 16.04
-
-```bash
-apt-get install -y php7.0-cli
-apt-get install -y autoconf automake autotools-dev build-essential re2c
-apt-get install -y  \
-  libbz2-dev \
-  libonig-dev \
-  libreadline-dev \
-  libssl-dev \
-  libxml2-dev \
-  libxslt1-dev \
-  pkg-config
 ```
 
 ### Ubuntu 13.04 & 14.04
