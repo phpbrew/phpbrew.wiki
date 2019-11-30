@@ -46,24 +46,17 @@ brew link --force libxml2
 ### Ubuntu 18.04
 
 ```sh
-apt-get install -y php7.2 php7.2-cli
+apt-get install -y php7.2-cli
 apt-get install -y build-essential autoconf automake autotools-dev re2c
 apt-get install -y  \
-  libxml2 libxml2-dev \
-  libssl-dev openssl \
-  libbz2-dev libcurl4-gnutls-dev libxslt-dev libzip-dev \
-  gettext \
-  libicu-dev \
-  libmcrypt-dev libmcrypt4 \
-  libmhash-dev libmhash2 \
-  libfreetype6 libfreetype6-dev \
-  libgd-dev libgd3 \
-  libpng-dev libpng16-16 \
-  libjpeg-dev libjpeg8-dev libjpeg8 \
-  libxpm4 libltdl7 libltdl-dev libreadline-dev
+  libbz2-dev \
+  libonig-dev \
+  libreadline-dev \
+  libssl-dev \
+  libxml2-dev \
+  libxslt-dev \
+  pkg-config
 ```
-
-
 
 To install the build dependencies for php7.2 in ubuntu, you can do:
 
@@ -85,6 +78,21 @@ if you only want to see the dependencies, you use apt-rdepends to see the build 
 ```sh
 apt-get install -y apt-rdepends
 apt-rdepends --build-depends php7.2
+```
+
+### Ubuntu 16.04
+
+```bash
+apt-get install -y php7.0-cli
+apt-get install -y autoconf automake autotools-dev build-essential re2c
+apt-get install -y  \
+  libbz2-dev \
+  libonig-dev \
+  libreadline-dev \
+  libssl-dev \
+  libxml2-dev \
+  libxslt1-dev \
+  pkg-config
 ```
 
 ### Ubuntu 13.04 & 14.04
@@ -128,33 +136,6 @@ With PostgreSQL:
 
 ```bash
 apt-get install postgresql postgresql-client postgresql-contrib
-```
-
-### Ubuntu 16.04
-
-```bash
-apt install \
-  php7.0 \
-  php7.0-curl \
-  php7.0-json \
-  php7.0-cgi \
-  php7.0-fpm \
-  autoconf \
-  automake \
-  libxml2-dev \
-  libcurl4-openssl-dev \
-  libssl-dev \
-  openssl \
-  gettext \
-  libicu-dev \
-  libmcrypt-dev \
-  libmcrypt4 \
-  libbz2-dev \
-  libreadline-dev \
-  build-essential \
-  libmhash-dev \
-  libmhash2 \
-  libxslt1-dev
 ```
 
 ## Fedora/CentOS Requirements
