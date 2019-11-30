@@ -44,6 +44,14 @@ This page lists the dependencies for each variant, you can select the minimum in
 
     apt-get install libldap2-dev
 
+## +mbstring
+
+As of PHP 7.4, the Oniguruma library is no longer bundled with PHP (see [php/php-src#3795](https://github.com/php/php-src/pull/3795)).
+
+**Ubuntu 16.04 and newer:**
+
+    apt-get install libonig-dev
+
 ## +openssl
 
 Note that:
