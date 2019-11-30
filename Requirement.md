@@ -162,17 +162,6 @@ phpbrew install 7.0 +default +fpm -- --with-libdir=lib64
 
 In order to be able to build PHP from an arbitrary source tree (e.g. from a git branch), an additional set of dependencies is needed.
 
-### Ubuntu
-
-```
-apt-get install autoconf bison re2c
-```
-
-## Fedora/CentOS
-
-```
-yum install autoconf bison re2c
-```
 
 ### MacPorts
 
@@ -184,4 +173,16 @@ port install automake autoconf bison re2c
 
 ```
 brew install automake autoconf bison re2c
+```
+
+### Ubuntu
+
+```
+apt-get install autoconf bison re2c
+```
+
+### Fedora/CentOS
+
+```
+yum install autoconf bison re2c
 ```
