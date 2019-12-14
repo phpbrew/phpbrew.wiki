@@ -4,9 +4,9 @@ Written by Raphael Stolt [original gist](https://gist.github.com/raphaelstolt/59
 
 After installing [phpbrew](https://github.com/c9s/phpbrew#install-phpbrew) it's time to install a set of chosen PHP versions. My picks at the time of this writing were:
 
-    sudo phpbrew install php-5.5.0 +default+dbs+mb+apxs2=/usr/sbin/apxs
-    sudo phpbrew install php-5.4.17 +default+dbs+mb+apxs2=/usr/sbin/apxs
-    sudo phpbrew install php-5.3.27 +default+dbs+mb+apxs2=/usr/sbin/apxs
+    sudo phpbrew install php-5.5.0 +default +dbs +mb +apxs2=/usr/sbin/apxs
+    sudo phpbrew install php-5.4.17 +default +dbs +mb +apxs2=/usr/sbin/apxs
+    sudo phpbrew install php-5.3.27 +default +dbs +mb +apxs2=/usr/sbin/apxs
 
 When not sure where apxs is located on your system, `whereis apxs` is quite chatty.
 
@@ -15,11 +15,11 @@ After the installations succeeded the picked PHP versions should be visible via 
     phpbrew list
     Installed versions:
       php-5.3.27       (/Users/stolt/.phpbrew/php/php-5.3.27)
-                       +default+dbs+mb+apxs2=/usr/sbin/apxs
+                       +default +dbs +mb +apxs2=/usr/sbin/apxs
       php-5.4.17       (/Users/stolt/.phpbrew/php/php-5.4.17)
-                       +default+dbs+mb+apxs2=/usr/sbin/apxs
+                       +default +dbs +mb +apxs2=/usr/sbin/apxs
       php-5.5.0        (/Users/stolt/.phpbrew/php/php-5.5.0)
-                       +default+dbs+mb+apxs2=/usr/sbin/apxs
+                       +default +dbs +mb +apxs2=/usr/sbin/apxs
 
 Extensions and PEAR packages (i.e. PHPUnit which might also be installed project specific via [Composer](http://getcomposer.org)) for PHP 5.5.0
 
