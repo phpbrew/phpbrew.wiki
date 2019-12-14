@@ -96,7 +96,7 @@ phpbrew ext install mysql
 please note that mysql extension must be compiled during the PHP installation. and here is what I recommended:
 
 ```
-phpbrew install +pdo+mysql
+phpbrew install +pdo +mysql
 ```
 
 ### can not configure with +gd
