@@ -175,13 +175,13 @@ Variants:
 
 例：
 
-    $ phpbrew install php-5.4.5 +default+dbs
+    $ phpbrew install php-5.4.5 +default +dbs
 
 それ以外のVARIANTクラスのPHPをビルドすることも可能です：
 
-    $ phpbrew install php-5.3.10 +mysql+sqlite+cgi
+    $ phpbrew install php-5.3.10 +mysql +sqlite +cgi
 
-    $ phpbrew install php-5.3.10 +mysql+debug+pgsql +apxs2
+    $ phpbrew install php-5.3.10 +mysql +debug +pgsql +apxs2
 
     $ phpbrew install php-5.3.10 +mysql +pgsql +apxs2=/usr/bin/apxs2
 
