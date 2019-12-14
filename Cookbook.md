@@ -17,7 +17,7 @@ phpbrew list -d             # for abbr
 You build the first:
 
 ```
-phpbrew install 5.5.17 +intl+icu
+phpbrew install 5.5.17 +intl +icu
 ```
 
 And you can inherit the variants and install as a different build by adding the `--alias` option:
@@ -48,7 +48,7 @@ $ phpbrew install --mirror http://us.php.net 5.5.10
 PHPBrew has a out of the box feature that you can specify the directory for building your PHP just like this:
 
 ```
-$ phpbrew install --build-dir /Volumes/ramdisk/phpbrew/build php-5.3.29 +default+intl
+$ phpbrew install --build-dir /Volumes/ramdisk/phpbrew/build php-5.3.29 +default +intl
 ```
 
 And you can combine the technics of creating RAM disk. for example, on Mac OS X, you can do this as root:
