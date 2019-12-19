@@ -76,6 +76,12 @@ Note that:
 
     apt-get install libpq5 libpq-dev
 
+## +sodium
+
+**Ubuntu:**
+
+    apt-get install libsodium-dev
+
 ## +sqlite
 
 **Ubuntu 16.04:**
