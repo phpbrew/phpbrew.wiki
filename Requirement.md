@@ -17,28 +17,11 @@ The instructions below help you to get things done. Please note that this docume
 
 ## Mac OS X Requirement
 
-### MacPorts
-
-If you're running PHP5 as the system PHP:
-
-```
-port install curl icu depof:php5 depof:php5-gd mcrypt gettext openssl
-```
-
-If you're running PHP7 as the system PHP:
-
-```
-port install curl icu depof:php72 depof:php72-gd mcrypt gettext openssl
-```
-
 ### HomeBrew
 
 ```
 xcode-select --install
-brew install curl pcre mhash libtool icu4c gettext jpeg openssl libxml2 mcrypt gmp libevent
-brew link icu4c
-brew link --force openssl
-brew link --force libxml2
+brew install autoconf pkg-config
 ```
 
 ## Ubuntu Requirements
@@ -162,27 +145,20 @@ phpbrew install 7.0 +default +fpm -- --with-libdir=lib64
 
 In order to be able to build PHP from an arbitrary source tree (e.g. from a git branch), an additional set of dependencies is needed.
 
-
-### MacPorts
-
-```
-port install automake autoconf bison re2c
-```
-
 ### HomeBrew
 
 ```
-brew install automake autoconf bison re2c
+brew install bison re2c
 ```
 
 ### Ubuntu
 
 ```
-apt-get install autoconf bison re2c
+apt-get install bison re2c
 ```
 
 ### Fedora/CentOS
 
 ```
-yum install autoconf bison re2c
+yum install bison re2c
 ```
