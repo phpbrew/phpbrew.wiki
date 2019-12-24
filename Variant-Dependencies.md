@@ -26,6 +26,12 @@ This page lists the dependencies for each variant, you can select the minimum in
 
     apt-get install libgmp-dev
 
+## +iconv
+
+**Homebrew:**
+
+    brew install libiconv
+
 ## +imap
 
 **Ubuntu:**
