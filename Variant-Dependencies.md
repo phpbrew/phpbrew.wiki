@@ -2,6 +2,10 @@ This page lists the dependencies for each variant, you can select the minimum in
 
 ## +curl
 
+**Homebrew:**
+
+    brew install curl
+
 **Ubuntu 16.04 and newer:**
 
     apt-get install libcurl4-openssl-dev
@@ -72,6 +76,10 @@ Note that:
 - PHP 5.6 and older require OpenSSL 1.0 and do not support OpenSSL 1.1.
 - As of Ubuntu 18.04, OpenSSL 1.1 is shipped.
 
+**Homebrew:**
+
+    brew install openssl
+
 **Ubuntu 14.04:**
 
     apt-get install libssl-dev
@@ -94,6 +102,12 @@ Note that:
 
     apt-get install libsqlite3-dev
 
+## +xml
+
+**Homebrew:**
+
+    brew install libxml2
+
 ## +zip
 
 As of PHP 7.3, [building against the bundled libzip is discouraged](https://www.php.net/manual/en/zip.installation.php).
@@ -105,3 +119,9 @@ As of PHP 7.3, [building against the bundled libzip is discouraged](https://www.
 **Ubuntu 16.04:**
 
     apt-get install libzip4 libzip-dev
+
+## +zlib
+
+**Homebrew:**
+
+    brew install zlib
