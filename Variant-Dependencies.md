@@ -54,6 +54,11 @@ This page lists the dependencies for each variant, you can select the minimum in
 
     apt-get install libldap2-dev
 
+In order to compile PHP 5 on [Ubuntu 11.10 and newer](https://superuser.com/questions/802025/configure-error-unable-to-locate-gmp-h/1199814#1199814), you may need to symlink some library files ([source](https://superuser.com/questions/802025/configure-error-unable-to-locate-gmp-h/1199814#1199814)):
+
+    ln -s /usr/lib/x86_64-linux-gnu/libldap.so /usr/lib/libldap.so
+    ln -s /usr/lib/x86_64-linux-gnu/liblber.so /usr/lib/liblber.so
+
 ## +mbstring
 
 As of PHP 7.4, the Oniguruma library is no longer bundled with PHP (see [php/php-src#3795](https://github.com/php/php-src/pull/3795)).
