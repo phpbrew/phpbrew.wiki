@@ -30,6 +30,10 @@ This page lists the dependencies for each variant, you can select the minimum in
 
     apt-get install libgmp-dev
 
+In order to compile PHP 5 with GMP on [Ubuntu 11.10 and newer](https://wiki.ubuntu.com/MultiarchSpec), you may need to symlink some library files ([source](https://superuser.com/questions/802025/configure-error-unable-to-locate-gmp-h/1199814#1199814)):
+
+    sudo ln -s /usr/include/x86_64-linux-gnu/gmp.h /usr/include/gmp.h
+
 ## +iconv
 
 **Homebrew:**
@@ -54,7 +58,7 @@ This page lists the dependencies for each variant, you can select the minimum in
 
     apt-get install libldap2-dev
 
-In order to compile PHP 5 on [Ubuntu 11.10 and newer](https://superuser.com/questions/802025/configure-error-unable-to-locate-gmp-h/1199814#1199814), you may need to symlink some library files ([source](https://superuser.com/questions/802025/configure-error-unable-to-locate-gmp-h/1199814#1199814)):
+In order to compile PHP 5 with LDAP on [Ubuntu 11.10 and newer](https://wiki.ubuntu.com/MultiarchSpec), you may need to symlink some library files ([source](https://serverfault.com/questions/633394/php-configure-not-finding-ldap-header-libraries/773747#773747)):
 
     ln -s /usr/lib/x86_64-linux-gnu/libldap.so /usr/lib/libldap.so
     ln -s /usr/lib/x86_64-linux-gnu/liblber.so /usr/lib/liblber.so
