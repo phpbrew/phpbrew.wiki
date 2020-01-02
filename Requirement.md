@@ -40,6 +40,7 @@ apt-get install \
   libxml2-dev \
   libxslt-dev \
   php7.2-cli \
+  php-bz2 \
   pkg-config
 ```
 
