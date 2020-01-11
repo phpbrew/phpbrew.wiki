@@ -41,7 +41,7 @@ apt-get install \
   libxml2-dev \
   libxslt-dev \
   php7.2-cli \
-  php-bz2 \
+  php7.2-bz2 \
   pkg-config
 ```
 
@@ -66,6 +66,7 @@ apt-get install \
   libxml2-dev \
   libxslt1-dev \
   php7.0-cli \
+  php7.0-bz2 \
   pkg-config
 ```
 
@@ -83,6 +84,7 @@ apt-get install \
   libxml2-dev \
   libxslt1-dev \
   php5-cli \
+  php5-bz2 \
   pkg-config
 ```
 
