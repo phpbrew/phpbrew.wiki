@@ -92,7 +92,7 @@ apt-get install \
 
 ```
 yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
-yum install php php-devel php-pear bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel libgsasl-devel openldap-devel
+yum install php php-bz2 php-devel php-pear bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel libgsasl-devel openldap-devel
 yum-builddep php
 ```
 
@@ -116,7 +116,7 @@ sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
 
 # If you don't have php
-sudo yum install --enablerepo=webtatic php php-xml
+sudo yum install --enablerepo=webtatic php php-bz2 php-xml
 wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.2-2.el5.rf.x86_64.rpm
 sudo rpm -Uvh rpmforge-release-0.5.2-2.el5.rf.x86_64.rpm
 sudo yum install --enablerepo=rpmforge libmhash
@@ -129,7 +129,7 @@ Reference: http://matome.naver.jp/odai/2133887830324055901
 Before you start phpbrew installation:
 
 ```
-sudo zypper in php7 php7-phar php7-curl php7-openssl
+sudo zypper in php7 php7-bz2 php7-phar php7-curl php7-openssl
 ```
 
 For default and fpm variant installation:
