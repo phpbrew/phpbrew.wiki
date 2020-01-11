@@ -12,6 +12,7 @@ The instructions below help you to get things done. Please note that this docume
 ## Dependencies
 
 * PHP5.3+
+* bz2
 * curl
 * gcc, binutils, autoconf, libxml, zlib, readline
 
