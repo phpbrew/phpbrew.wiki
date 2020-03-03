@@ -166,3 +166,10 @@ apt-get install bison re2c
 ```
 yum install bison re2c
 ```
+
+### Manjaro
+
+[Community Contributed wiki entry]
+
+- Install php7.4+ , `pkg-config` 
+- Enable bz2 exception by un-commenting relevant entry `/etc/php/php.ini` file
