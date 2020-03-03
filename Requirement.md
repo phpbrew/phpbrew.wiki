@@ -88,6 +88,16 @@ apt-get install \
   pkg-config
 ```
 
+## Debian
+
+The following is the minimum requirements for phpbrew  to be able to build php versions with the `+default` variant.
+As an extra bonus, the command below doesn't install apache2, which is a dependency for php in Debian!
+It has been tested with Debian Bullseye (testing as of 2020).
+
+```
+sudo apt install php7.3 php7.3-common php7.3-cli php7.3-fpm build-essential autoconf automake autotools-dev re2c libxml2 libxml2-dev libssl-dev openssl gettext libicu-dev libmcrypt-dev libmcrypt4 libmhash-dev libmhash2 libfreetype6 libfreetype6-dev libgd-dev libgd3 libpng-dev libpng16-16 libjpeg-dev libxpm4 libltdl7 libltdl-dev libreadline-dev php7.3-bz2 libbz2-dev libcurl4-gnutls-dev libzip-dev
+```
+
 ## Fedora/CentOS Requirements
 
 ```
