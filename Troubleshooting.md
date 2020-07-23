@@ -126,6 +126,7 @@ configure: error: Please reinstall the libcurl distribution -
 You can fix it on Ubuntu with:
 
 ```
+sudo apt-get install libcurl4-gnutls-dev
 sudo ln -s /usr/include/x86_64-linux-gnu/curl /usr/local/include/curl
 ```
 
