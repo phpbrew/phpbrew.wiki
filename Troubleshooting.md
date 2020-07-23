@@ -111,6 +111,27 @@ Execute the following command:
 
     ln -s /usr/include/freetype2 /usr/include/freetype2/freetype
 
+### On Ubuntu 20.04, easy.h should be in <curl-dir>/include/curl/
+
+If you see the following error:
+
+```
+checking for cURL in default path... not found
+
+configure: error: Please reinstall the libcurl distribution -
+
+    easy.h should be in <curl-dir>/include/curl/
+```
+
+You can fix it on Ubuntu with:
+
+```
+sudo ln -s /usr/include/x86_64-linux-gnu/curl /usr/local/include/curl
+```
+
+Related issues:
+- https://github.com/phpbrew/phpbrew/issues/861
+
 ### configure: error: Please reinstall the iconv library:
 
 There is a php build system bug on Linux: <https://bugs.php.net/bug.php?id=48451>
