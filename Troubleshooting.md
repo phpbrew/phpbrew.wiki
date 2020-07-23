@@ -1,3 +1,29 @@
+* [You should not see this, please check if bashrc is sourced in your shell.](#you-should-not-see-this-please-check-if-bashrc-is-sourced-in-your-shell)
+* [I can't install extension, why?](#i-cant-install-extension-why)
+* [Version &lt; 5.3.22 not found](#version--5322-not-found)
+* [fatal error: 'ext/mysqlnd/mysqlnd.h' file not found](#fatal-error-extmysqlndmysqlndh-file-not-found)
+* [can not configure with  gd](#can-not-configure-with-gd)
+* [On Ubuntu 14.04, configure: error: freetype.h not found:](#on-ubuntu-1404-configure-error-freetypeh-not-found)
+* [On Ubuntu 20.04, easy.h should be in /include/curl/](#on-ubuntu-2004-easyh-should-be-in-includecurl)
+* [configure: error: Please reinstall the iconv library:](#configure-error-please-reinstall-the-iconv-library)
+* [iconv: undefined reference to `libiconv_open'](#iconv-undefined-reference-to-libiconv_open)
+* [install php5.3.24 and it reports "unrecognized option -export-dynamic'"](#install-php5324-and-it-reports-unrecognized-option--export-dynamic)
+* [library or header file not found](#library-or-header-file-not-found)
+* [pcre.h is not found when installing extension](#pcreh-is-not-found-when-installing-extension)
+* [PHP Fatal error:  require(): Failed opening required 'phar://phpbrew.phar/Universal/ClassLoader/SplClassLoader.php'](#php-fatal-error--require-failed-opening-required-pharphpbrewpharuniversalclassloadersplclassloaderphp)
+* [fatal error: ft2build.h: No such file or directory](#fatal-error-ft2buildh-no-such-file-or-directory)
+* [error: dereferencing pointer to incomplete type](#error-dereferencing-pointer-to-incomplete-type)
+* [configure: error: Unable to detect ICU prefix or no failed. Please verify ICU install prefix and make sure icu-config works.](#configure-error-unable-to-detect-icu-prefix-or-no-failed-please-verify-icu-install-prefix-and-make-sure-icu-config-works)
+* [error: name lookup timed out](#error-name-lookup-timed-out)
+* [configure: error: Please reinstall readline - I cannot find readline.h](#configure-error-please-reinstall-readline---i-cannot-find-readlineh)
+* [configure: error: mcrypt.h not found. Please reinstall libmcrypt.](#configure-error-mcrypth-not-found-please-reinstall-libmcrypt)
+* [configure: error: Unable to find gd.h anywhere under /usr](#configure-error-unable-to-find-gdh-anywhere-under-usr)
+* [My apache2 doesn't use the installed php? what's wrong?](#my-apache2-doesnt-use-the-installed-php-whats-wrong)
+* [ apxs2= doesn't work, the php apache2 module isn't compiled](#apxs2-doesnt-work-the-php-apache2-module-isnt-compiled)
+* [Can't build php 5.2, what's wrong?](#cant-build-php-52-whats-wrong)
+* [I cannot install extension X with PHP 7](#i-cannot-install-extension-x-with-php-7)
+
+
 ### You should not see this, please check if bashrc is sourced in your shell.
 
 If you saw this, please run `init` command to initialize the shell script file:
