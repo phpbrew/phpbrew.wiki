@@ -111,7 +111,7 @@ Execute the following command:
 
     ln -s /usr/include/freetype2 /usr/include/freetype2/freetype
 
-### On Ubuntu 20.04, easy.h should be in <curl-dir>/include/curl/
+### On Ubuntu 20.04, easy.h should be in \<curl-dir\>/include/curl/
 
 If you see the following error:
 
