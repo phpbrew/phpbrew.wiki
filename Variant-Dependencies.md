@@ -54,6 +54,10 @@ In order to compile PHP 5 with GMP on [Ubuntu 11.10 and newer](https://wiki.ubun
 
 ## +ldap
 
+**Homebrew:**
+
+    brew install openldap
+
 **Ubuntu:**
 
     apt-get install libldap2-dev
