@@ -99,6 +99,10 @@ Note that:
 
 ## +pgsql
 
+**Homebrew**
+
+    brew install libpq
+
 **Ubuntu 16.04:**
 
     apt-get install libpq5 libpq-dev
