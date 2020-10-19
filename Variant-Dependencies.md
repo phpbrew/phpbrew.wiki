@@ -99,7 +99,7 @@ Note that:
 
 ## +pgsql
 
-**Homebrew**
+**Homebrew:**
 
     brew install libpq
 
