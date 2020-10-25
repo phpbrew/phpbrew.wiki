@@ -40,7 +40,12 @@ In order to compile PHP 5 with GMP on [Ubuntu 11.10 and newer](https://wiki.ubun
 
     brew install libiconv
 
-## +imap
+## +imap (also requires +openssl dependencies)
+
+**Homebrew:**
+
+    brew install imap-uw
+    brew install krb5
 
 **Ubuntu:**
 
