@@ -50,6 +50,7 @@ In order to compile PHP 5 with GMP on [Ubuntu 11.10 and newer](https://wiki.ubun
 **Ubuntu:**
 
     apt-get install libc-client2007e libc-client2007e-dev libkrb5-dev
+    ln -s /usr/lib/libc-client.a /usr/lib/x86_64-linux-gnu
 
 ## +intl
 
