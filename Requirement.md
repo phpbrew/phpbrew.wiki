@@ -37,6 +37,8 @@ apt-get install \
   libbz2-dev \
   libreadline-dev \
   libsqlite3-dev \
+  libcurl4-gnutls-dev \
+  libzip-dev \
   libssl-dev \
   libxml2-dev \
   libxslt-dev \
