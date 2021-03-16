@@ -125,6 +125,16 @@ Note that:
 
     apt-get install libsqlite3-dev
 
+## +sqlsrv
+
+**Homebrew** ([documentation](https://docs.microsoft.com/en-us/sql/connect/odbc/linux-mac/install-microsoft-odbc-driver-sql-server-macos?view=sql-server-ver15))**:**
+
+    brew install msodbcsql17 mssql-tools
+
+**Ubuntu:**
+
+See the [documentation](https://docs.microsoft.com/en-us/sql/connect/odbc/linux-mac/installing-the-microsoft-odbc-driver-for-sql-server?view=sql-server-ver15#ubuntu17).
+
 ## +xml
 
 **Homebrew:**
