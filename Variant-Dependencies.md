@@ -20,9 +20,13 @@ This page lists the dependencies for each variant, you can select the minimum in
 
     apt-get install libjpeg8-dev libpng-dev libfreetype6-dev
 
-**Ubuntu 16.04 and older:**
+**Ubuntu 16.04 to 20.10:**
 
     apt-get install libjpeg8-dev libpng12-dev libfreetype6-dev
+
+**Ubuntu 21.10 and older:**
+
+    apt-get install libjpeg-dev libpng-dev libfreetype-dev
 
 ## +gmp
 
