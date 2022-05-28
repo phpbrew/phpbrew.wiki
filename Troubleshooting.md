@@ -22,6 +22,7 @@
 * [ apxs2= doesn't work, the php apache2 module isn't compiled](#apxs2-doesnt-work-the-php-apache2-module-isnt-compiled)
 * [Can't build php 5.2, what's wrong?](#cant-build-php-52-whats-wrong)
 * [I cannot install extension X with PHP 7](#i-cannot-install-extension-x-with-php-7)
+* [configure: error: Package requirements (oniguruma) were not met](#configure:-error:-Package-requirements-(oniguruma)-were-not-met)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -393,3 +394,13 @@ You can install them by [pointing extension installer to particular repository a
 As for the time of writing this, redis or memcached can be installed with:
 * `phpbrew ext install https://github.com/phpredis/phpredis php7`
 * `phpbrew ext install https://github.com/php-memcached-dev/php-memcached php7 -- --disable-memcached-sasl`
+
+### configure: error: Package requirements (oniguruma) were not met
+
+Since compiling the `php-7.4+` version with `mbstring` extension, it needs to install the `libonig-dev` package firstly.
+
+For Ubuntu:
+
+```sh
+sudo apt-get install libonig-dev
+```
