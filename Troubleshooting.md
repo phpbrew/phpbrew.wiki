@@ -22,7 +22,7 @@
 * [ apxs2= doesn't work, the php apache2 module isn't compiled](#apxs2-doesnt-work-the-php-apache2-module-isnt-compiled)
 * [Can't build php 5.2, what's wrong?](#cant-build-php-52-whats-wrong)
 * [I cannot install extension X with PHP 7](#i-cannot-install-extension-x-with-php-7)
-* [configure: error: Package requirements (oniguruma) were not met](#configure:-error:-Package-requirements-(oniguruma)-were-not-met)
+* [configure: error: Package requirements (oniguruma) were not met](#configure-error-package-requirements-oniguruma-were-not-met)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
