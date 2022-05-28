@@ -170,13 +170,13 @@ brew install bison re2c
 ### Ubuntu
 
 ```
-apt-get install bison re2c
+sudo apt-get install bison re2c
 ```
 
 ### Fedora/CentOS
 
 ```
-yum install bison re2c
+sudo yum install bison re2c
 ```
 
 ### Manjaro
