@@ -32,7 +32,7 @@ The following requirements will satisfy the `+neutral` variant.
 ### Ubuntu 18.04
 
 ```sh
-apt-get install \
+sudo apt-get install \
   build-essential \
   libbz2-dev \
   libreadline-dev \
@@ -59,7 +59,7 @@ Notes:
 ### Ubuntu 16.04
 
 ```
-apt-get install \
+sudo apt-get install \
   build-essential \
   libbz2-dev \
   libreadline-dev \
@@ -77,7 +77,7 @@ apt-get install \
 **Please note that you need to disable the Suhosin patch to run PHPBrew.**
 
 ```
-apt-get install \
+sudo apt-get install \
   build-essential \
   libbz2-dev \
   libreadline-dev \
@@ -103,7 +103,7 @@ sudo apt install php7.3 php7.3-common php7.3-cli php7.3-fpm build-essential auto
 ## Fedora/CentOS Requirements
 
 ```
-yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
+sudo yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
 yum install php php-bz2 php-devel php-pear bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel libgsasl-devel openldap-devel
 yum-builddep php
 ```
