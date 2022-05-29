@@ -23,6 +23,7 @@
 * [Can't build php 5.2, what's wrong?](#cant-build-php-52-whats-wrong)
 * [I cannot install extension X with PHP 7](#i-cannot-install-extension-x-with-php-7)
 * [configure: error: Package requirements (oniguruma) were not met](#configure-error-package-requirements-oniguruma-were-not-met)
+* [Compiling PHP7.4 with the OpenSSL extension error in Ubuntu 22.04](#compiling-php74-with-the-openssl-extension-error-in-ubuntu-2204)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -403,4 +404,27 @@ For Ubuntu:
 
 ```sh
 sudo apt-get install libonig-dev
+```
+
+### Compiling PHP7.4 with the OpenSSL extension error in Ubuntu 22.04
+
+- The issue is described [here](https://github.com/phpbrew/phpbrew/issues/1263).
+- The resolved solution is as follows:
+
+- Compile the OpenSSL 1.1 from source
+
+```sh
+cd $HOME
+wget https://www.openssl.org/source/openssl-1.1.1i.tar.gz
+tar xzf $HOME/openssl/openssl-1.1.1i.tar.gz
+cd openssl-1.1.1i
+./Configure --prefix=$HOME/openssl-1.1.1i/bin -fPIC -shared linux-x86_64
+make -j 8 
+make install
+```
+
+- Set the OpenSSL1.1 path and compile the PHP 7.4.29 with PHPBrew
+
+```sh
+export PKG_CONFIG_PATH=$HOME/openssl-1.1.1i/bin/lib/pkgconfig && phpbrew --debug install 7.4 +default
 ```
