@@ -29,6 +29,24 @@ brew install autoconf pkg-config
 
 The following requirements will satisfy the `+neutral` variant.
 
+### Ubuntu 22.04
+
+```sh
+sudo apt-get install \
+  build-essential \
+  libbz2-dev \
+  libreadline-dev \
+  libsqlite3-dev \
+  libcurl4-gnutls-dev \
+  libzip-dev \
+  libssl-dev \
+  libxml2-dev \
+  libxslt-dev \
+  php8.1-cli \
+  php8.1-bz2 \
+  pkg-config
+```
+
 ### Ubuntu 20.04
 
 ```sh
