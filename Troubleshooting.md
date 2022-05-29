@@ -23,7 +23,8 @@
 * [Can't build php 5.2, what's wrong?](#cant-build-php-52-whats-wrong)
 * [I cannot install extension X with PHP 7](#i-cannot-install-extension-x-with-php-7)
 * [configure: error: Package requirements (oniguruma) were not met](#configure-error-package-requirements-oniguruma-were-not-met)
-* [Compiling PHP7.4 with the OpenSSL extension error in Ubuntu 22.04](#compiling-php74-with-the-openssl-extension-error-in-ubuntu-2204)
+* [Compiling the PHP7.4 with the OpenSSL extension error in Ubuntu 22.04](#compiling-php74-with-the-openssl-extension-error-in-ubuntu-2204)
+* [Compiling the PHP with Apache2 SAPI support error about Exception: apxs binary is not executable](#compiling-the-php-with-apache2-sapi-support-error-about-exception-apxs-binary-is-not-executable)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -427,4 +428,14 @@ make install
 
 ```sh
 export PKG_CONFIG_PATH=$HOME/openssl-1.1.1i/bin/lib/pkgconfig && phpbrew --debug install 7.4 +default
+```
+
+### Compiling the PHP with Apache2 SAPI support error about Exception: apxs binary is not executable
+
+To compile the PHP with Apache2 SAPI support, it needs to install the Apache2 development package.
+
+For Ubuntu:
+
+```sh
+sudo apt-get install apache2-dev
 ```
