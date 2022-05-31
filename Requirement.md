@@ -140,7 +140,10 @@ sudo apt install php7.3 php7.3-common php7.3-cli php7.3-fpm build-essential auto
 
 ```
 sudo yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
-yum install php php-bz2 php-devel php-pear bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel libcurl-devel libgsasl-devel openldap-devel
+yum install php php-bz2 php-devel php-pear \
+    bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel \
+    libcurl-devel libgsasl-devel openldap-devel \
+    libzip-devel readline-devel
 yum-builddep php
 ```
 
