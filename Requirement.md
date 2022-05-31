@@ -169,17 +169,17 @@ sudo apt install php7.4 php7.4-common php7.4-cli php7.4-fpm \
 
 ```
 sudo yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
-yum install php php-bz2 php-devel php-pear \
+sudo yum install php php-bz2 php-devel php-pear \
     bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel \
     libcurl-devel libgsasl-devel openldap-devel \
     libzip-devel readline-devel
-yum-builddep php
+sudo yum-builddep php
 ```
 
 To compile with `+apxs2`
 
 ```
-yum install httpd-devel
+sudo yum install httpd-devel
 ```
 
 ## CentOS Requirement
