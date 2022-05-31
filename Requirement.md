@@ -167,10 +167,7 @@ sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
 
 # If you don't have php
-sudo yum install --enablerepo=webtatic php php-bz2 php-xml
-wget http://pkgs.repoforge.org/rpmforge-release/rpmforge-release-0.5.2-2.el5.rf.x86_64.rpm
-sudo rpm -Uvh rpmforge-release-0.5.2-2.el5.rf.x86_64.rpm
-sudo yum install --enablerepo=rpmforge libmhash
+sudo yum install --enablerepo=extras php php-bz2 php-xml libmhash
 ```
 
 Reference: http://matome.naver.jp/odai/2133887830324055901
