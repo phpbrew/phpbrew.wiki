@@ -195,6 +195,23 @@ sudo yum install php-json php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
+### CentOS 9
+
+```
+sudo yum install epel-release
+sudo yum config-manager --set-enabled powertools
+sudo yum config-manager --set-enabled crb
+sudo yum update
+
+sudo yum install make gcc gcc-c++ kernel-devel
+
+sudo yum install php-json php-bz2 php-devel php-pear \
+    bzip2-devel yum-utils libmcrypt-devel libpq-devel libxslt-devel pcre-devel \
+    libcurl-devel libgsasl-devel openldap-devel \
+    libzip-devel readline-devel
+sudo yum-builddep php
+```
+
 To compile with `+apxs2`
 
 ```
