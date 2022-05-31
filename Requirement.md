@@ -167,10 +167,29 @@ sudo apt install php7.4 php7.4-common php7.4-cli php7.4-fpm \
 
 ## Fedora/CentOS Requirements
 
+### Fedora 34/CentOS 7
 ```
-sudo yum install make gcc gcc-c++ kernel-devel # these are equivalent to Debian's "build-essential"
+# these are equivalent to Debian's "build-essential"
+sudo yum install make gcc gcc-c++ kernel-devel
+
 sudo yum install php php-bz2 php-devel php-pear \
     bzip2-devel yum-utils libmcrypt-devel libpqxx-devel libxslt-devel pcre-devel \
+    libcurl-devel libgsasl-devel openldap-devel \
+    libzip-devel readline-devel
+sudo yum-builddep php
+```
+
+### CentOS 8
+
+```
+sudo yum install epel-release
+sudo yum config-manager --set-enabled powertools
+sudo yum update
+
+sudo yum install make gcc gcc-c++ kernel-devel
+
+sudo yum install php-json php-bz2 php-devel php-pear \
+    bzip2-devel yum-utils libmcrypt-devel libpq-devel libxslt-devel pcre-devel \
     libcurl-devel libgsasl-devel openldap-devel \
     libzip-devel readline-devel
 sudo yum-builddep php
@@ -189,6 +208,9 @@ sudo yum install httpd-devel
 CentOS package requirements are the same as Fedora
 
 ```
+# CentOS/RHEL 8.x:
+sudo yum install epel-release
+
 # CentOS/RHEL 7.x:
 sudo yum install epel-release
 sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
