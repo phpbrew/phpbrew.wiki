@@ -170,8 +170,6 @@ sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
 sudo yum install --enablerepo=extras php php-bz2 php-xml libmhash
 ```
 
-Reference: http://matome.naver.jp/odai/2133887830324055901
-
 ## openSUSE Tumbleweed
 
 Before you start phpbrew installation:
