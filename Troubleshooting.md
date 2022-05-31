@@ -399,6 +399,7 @@ As for the time of writing this, redis or memcached can be installed with:
 
 ### configure: error: Package requirements (oniguruma) were not met
 
+The error message sometimes is `Alternatively, you may set the environment variables ONIG_CFLAGS`.
 Since compiling the `php-7.4+` version with `mbstring` extension, it needs to install the `libonig-dev` package firstly.
 
 For Ubuntu:
