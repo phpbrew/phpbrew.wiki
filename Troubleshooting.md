@@ -290,8 +290,21 @@ configure: error: Unable to detect ICU prefix or no failed. Please verify ICU in
 Your icu4c is not setup properly, you need to run:
 
 ```
+# For macOS
 brew install intltool icu4c
 brew link icu4c gettext --force
+```
+
+If it ensures that the related `libicu-dev` package is installed in Debian/Ubuntu, it should miss the `icu-config` command.
+
+The solution is available [here](https://github.com/phpbrew/phpbrew/issues/1034#issuecomment-761531093).
+
+Using the following command to resolve this issue:
+
+```
+wget https://gist.githubusercontent.com/jasny/e91f4e2d386e91e6de5cf581795e9408/raw/16e2c42136eb3f214222c80d492e71942b77f174/icu-config
+chmod +x icu-config
+sudo mv icu-config /usr/bin
 ```
 
 ### error: name lookup timed out
