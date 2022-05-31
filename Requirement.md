@@ -7,7 +7,7 @@ The instructions below help you to get things done. Please note that this docume
 * Mac OS 10.5+
 * Ubuntu
 * Debian
-* RHEL / CentOS
+* Fedora / RHEL / CentOS
 
 ## Dependencies
 
@@ -195,7 +195,7 @@ sudo yum install php-json php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### CentOS 9
+### Fedora 36/CentOS 9
 
 ```
 sudo yum install epel-release
