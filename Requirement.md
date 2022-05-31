@@ -179,7 +179,7 @@ sudo yum install php php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### CentOS 8
+### Fedora 35/CentOS 8
 
 ```
 sudo yum install epel-release
