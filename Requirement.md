@@ -7,7 +7,7 @@ The instructions below help you to get things done. Please note that this docume
 * Mac OS 10.5+
 * Ubuntu
 * Debian
-* RHEL / CentOS
+* RHEL / CentOS / Rocky Linux
 * Fedora
 
 ## Dependencies
@@ -180,7 +180,7 @@ sudo yum install php php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### CentOS 8
+### CentOS 8 / Rocky Linux 8
 
 ```
 sudo yum install epel-release
