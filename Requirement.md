@@ -180,7 +180,7 @@ sudo yum install php php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### Fedora 35/CentOS 8
+### CentOS 8
 
 ```
 sudo yum install epel-release
@@ -196,7 +196,7 @@ sudo yum install php-json php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### Fedora 36/CentOS 9
+### CentOS 9
 
 ```
 sudo yum install epel-release
@@ -204,6 +204,18 @@ sudo yum config-manager --set-enabled powertools
 sudo yum config-manager --set-enabled crb
 sudo yum update
 
+sudo yum install make gcc gcc-c++ kernel-devel
+
+sudo yum install php-json php-bz2 php-devel php-pear \
+    bzip2-devel yum-utils libmcrypt-devel libpq-devel libxslt-devel pcre-devel \
+    libcurl-devel libgsasl-devel openldap-devel \
+    libzip-devel readline-devel
+sudo yum-builddep php
+```
+
+### Fedora 35/Fedora 36
+
+```
 sudo yum install make gcc gcc-c++ kernel-devel
 
 sudo yum install php-json php-bz2 php-devel php-pear \
