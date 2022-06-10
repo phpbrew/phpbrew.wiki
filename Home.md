@@ -19,6 +19,7 @@
 * [[Contribution]]
 * [[Release Process]]
 * [[Extension Installer Development]]
+* [[Development version setup]]
 
 #### See also
 
