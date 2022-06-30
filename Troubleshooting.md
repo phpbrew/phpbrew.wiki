@@ -22,7 +22,7 @@
 * [ apxs2= doesn't work, the php apache2 module isn't compiled](#apxs2-doesnt-work-the-php-apache2-module-isnt-compiled)
 * [Can't build php 5.2, what's wrong?](#cant-build-php-52-whats-wrong)
 * [I cannot install extension X with PHP 7](#i-cannot-install-extension-x-with-php-7)
-* [configure: error: Package requirements (oniguruma) were not met](#configure:-error:-package-requirements-oniguruma-were-not-met)
+* [configure: error: Package requirements (oniguruma) were not met](#configure-error-package-requirements-oniguruma-were-not-met)
 * [Compiling the PHP7.4 with the OpenSSL extension error in Ubuntu 22.04](#compiling-php74-with-the-openssl-extension-error-in-ubuntu-2204)
 * [Compiling the PHP with Apache2 SAPI support error about Exception: apxs binary is not executable](#compiling-the-php-with-apache2-sapi-support-error-about-exception-apxs-binary-is-not-executable)
 
