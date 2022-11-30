@@ -25,6 +25,7 @@
 * [configure: error: Package requirements (oniguruma) were not met](#configure-error-package-requirements-oniguruma-were-not-met)
 * [Compiling the PHP7.4 with the OpenSSL extension error in Ubuntu 22.04](#compiling-php74-with-the-openssl-extension-error-in-ubuntu-2204)
 * [Compiling the PHP with Apache2 SAPI support error about Exception: apxs binary is not executable](#compiling-the-php-with-apache2-sapi-support-error-about-exception-apxs-binary-is-not-executable)
+* [Running the phpbrew fpm start command is failed](#running-the-phpbrew-fpm-start-command-is-failed)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -454,3 +455,16 @@ For Ubuntu:
 ```sh
 sudo apt-get install apache2-dev
 ```
+
+### Running the phpbrew fpm start command is failed
+
+When running the `phpbrew fpm start` command, it presents the following error message:
+
+```
+Starting php-fpm...
+[30-Nov-2022 08:24:18] ERROR: [pool www] cannot get gid for group 'nobody'
+[30-Nov-2022 08:24:18] ERROR: FPM initialization failed
+php-fpm start failed.
+```
+
+It seems that the `nobody` group is not found and it can simply run the `groupadd nobody` command to resolve the issue.
