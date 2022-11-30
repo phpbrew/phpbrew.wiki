@@ -432,7 +432,7 @@ sudo apt-get install libonig-dev
 ```sh
 cd $HOME
 wget https://www.openssl.org/source/openssl-1.1.1i.tar.gz
-tar xzf $HOME/openssl/openssl-1.1.1i.tar.gz
+tar -xzf $HOME/openssl-1.1.1i.tar.gz
 cd openssl-1.1.1i
 ./Configure --prefix=$HOME/openssl-1.1.1i/bin -fPIC -shared linux-x86_64
 make -j 8 
