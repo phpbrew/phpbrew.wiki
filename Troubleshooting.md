@@ -26,6 +26,7 @@
 * [Compiling the PHP7.4 with the OpenSSL extension error in Ubuntu 22.04](#compiling-php74-with-the-openssl-extension-error-in-ubuntu-2204)
 * [Compiling the PHP with Apache2 SAPI support error about Exception: apxs binary is not executable](#compiling-the-php-with-apache2-sapi-support-error-about-exception-apxs-binary-is-not-executable)
 * [Running the phpbrew fpm start command is failed](#running-the-phpbrew-fpm-start-command-is-failed)
+* [Unable to compile gd for php7.2 or 7.3 in Ubuntu 20.04.1 LTS using freetype support](#unable-to-compile-gd-for-php72-or-73-in-ubuntu-20041-lts-using-freetype-support)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -468,3 +469,7 @@ php-fpm start failed.
 ```
 
 It seems that the `nobody` group is not found and it can simply run the `groupadd nobody` command to resolve the issue.
+
+### Unable to compile gd for php7.2 or 7.3 in Ubuntu 20.04.1 LTS using freetype support
+
+The current solution is described [here](https://github.com/phpbrew/phpbrew/issues/1213#issuecomment-1331980542).
