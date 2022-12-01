@@ -56,6 +56,8 @@ extensions:
         xdebug: stable
 ```
 
+To look at another full example, please refer the [reply](https://github.com/phpbrew/phpbrew/issues/977#issue-356546306).
+
 ## Custom virtual variants feature
 
 The virtual variants are defined in the config file (see _variants_ in the config example above) and can overwrite the default configuration of the features (see _gd_ in the config example above), these config is only used if you call the custom virtual variant.
