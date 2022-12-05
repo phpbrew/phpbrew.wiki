@@ -27,6 +27,7 @@
 * [Compiling the PHP with Apache2 SAPI support error about Exception: apxs binary is not executable](#compiling-the-php-with-apache2-sapi-support-error-about-exception-apxs-binary-is-not-executable)
 * [Running the phpbrew fpm start command is failed](#running-the-phpbrew-fpm-start-command-is-failed)
 * [Unable to compile gd for php7.2 or 7.3 in Ubuntu 20.04.1 LTS using freetype support](#unable-to-compile-gd-for-php72-or-73-in-ubuntu-20041-lts-using-freetype-support)
+* [PHP build failing readdir_r on the macOS 11.x](#php-build-failing-readdir_r-on-the-macos-11x)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -473,3 +474,9 @@ It seems that the `nobody` group is not found and it can simply run the `groupad
 ### Unable to compile gd for php7.2 or 7.3 in Ubuntu 20.04.1 LTS using freetype support
 
 The current solution is described [here](https://github.com/phpbrew/phpbrew/issues/1213#issuecomment-1331980542).
+
+### PHP build failing readdir_r on the macOS 11.x
+
+The issue and solution is described [here](https://github.com/phpbrew/phpbrew/issues/1222).
+
+It can run the `export CFLAGS="-Wno-implicit-function-declaration"` command to set the `CFLAGS` environment variables before running the `phpbrew install` command.
