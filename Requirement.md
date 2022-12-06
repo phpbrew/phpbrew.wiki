@@ -28,7 +28,7 @@ brew install autoconf pkg-config
 
 ## Ubuntu Requirements
 
-The following requirements will satisfy the `+neutral` variant.
+The following requirements will satisfy the `+neutral` and `+default` variant.
 
 ### Ubuntu 22.04
 
