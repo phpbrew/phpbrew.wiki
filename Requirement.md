@@ -296,9 +296,12 @@ sudo apt-get install bison re2c
 sudo yum install bison re2c
 ```
 
-### Manjaro
+### Manjaro/Arch Linux
 
-[Community Contributed wiki entry]
-
-- Install php7.4+ , `pkg-config` 
+- Install php7.4+ , `pkg-config`
 - Enable bz2 extension by un-commenting relevant entry `/etc/php/php.ini` file
+- Here is the command for PHPBrew with `+default` variant:
+
+```sh
+sudo pacman -S openssl-1.1 php base-devel libxslt pkg-config
+```
