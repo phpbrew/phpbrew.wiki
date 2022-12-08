@@ -253,19 +253,19 @@ sudo rpm -Uvh https://mirror.webtatic.com/yum/el6/latest.rpm
 sudo yum install --enablerepo=extras php php-bz2 php-xml libmhash
 ```
 
-## openSUSE Tumbleweed
+## openSUSE Tumbleweed/Leap
 
 Before you start phpbrew installation:
 
 ```
-sudo zypper in php7 php7-bz2 php7-phar php7-curl php7-openssl
+sudo zypper in php7 php7-bz2 php7-phar php7-curl php7-openssl php7-json
 ```
 
 For default and fpm variant installation:
 
 ```
 sudo zypper in -t pattern devel_basis 
-sudo zypper in libxml2-devel libopenssl-devel libbz2-devel libmcrypt-devel libxslt-devel
+sudo zypper in libxml2-devel libopenssl-devel libbz2-devel libxslt-devel libcurl-devel libzip-devel bzip2
 ```
 
 To install
