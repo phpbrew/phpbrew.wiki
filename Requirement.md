@@ -7,7 +7,7 @@ The instructions below help you to get things done. Please note that this docume
 * Mac OS 10.5+
 * Ubuntu
 * Debian
-* RHEL / CentOS / Rocky Linux
+* RHEL / CentOS / Rocky Linux / AlmaLinux
 * Fedora
 
 ## Dependencies
@@ -196,7 +196,7 @@ sudo yum install php-json php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### CentOS 9
+### CentOS 9/AlmaLinux 9
 
 ```
 sudo yum install epel-release
@@ -213,7 +213,7 @@ sudo yum install php-json php-bz2 php-devel php-pear \
 sudo yum-builddep php
 ```
 
-### Fedora 35/Fedora 36
+### Fedora 35/Fedora 36/Fedora 37
 
 ```
 sudo yum install make gcc gcc-c++ kernel-devel
