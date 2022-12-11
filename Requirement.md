@@ -61,6 +61,7 @@ sudo apt-get install \
   libssl-dev \
   libxml2-dev \
   libxslt-dev \
+  libonig-dev \
   php7.4-cli \
   php7.4-bz2 \
   pkg-config
