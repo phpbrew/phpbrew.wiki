@@ -3,7 +3,7 @@ If you're impatient, you can follow the following steps to get things ready.
 **BE SURE TO INSTALL THE REQUIRED PACKAGES**
 
 ```bash
-curl -L -O https://github.com/phpbrew/phpbrew/raw/master/phpbrew.phar
+curl -L -O https://github.com/phpbrew/phpbrew/releases/latest/download/phpbrew.phar
 chmod +x phpbrew.phar
 
 # Move phpbrew.phar to somewhere can be found by your $PATH
