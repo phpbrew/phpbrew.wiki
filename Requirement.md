@@ -45,6 +45,7 @@ sudo apt-get install \
   libxslt-dev \
   php8.1-cli \
   php8.1-bz2 \
+  php8.1-xml \
   pkg-config
 ```
 
@@ -64,6 +65,7 @@ sudo apt-get install \
   libonig-dev \
   php7.4-cli \
   php7.4-bz2 \
+  php7.4-xml \
   pkg-config
 ```
 
@@ -82,6 +84,7 @@ sudo apt-get install \
   libxslt-dev \
   php7.2-cli \
   php7.2-bz2 \
+  php7.2-xml \
   pkg-config
 ```
 
@@ -107,6 +110,7 @@ sudo apt-get install \
   libxslt1-dev \
   php7.0-cli \
   php7.0-bz2 \
+  php7.0-xml \
   pkg-config
 ```
 
@@ -125,6 +129,7 @@ sudo apt-get install \
   libxslt1-dev \
   php5-cli \
   php5-bz2 \
+  php5-xml \
   pkg-config
 ```
 
