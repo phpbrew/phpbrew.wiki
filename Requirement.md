@@ -142,7 +142,7 @@ sudo apt install php7.0 php7.0-common php7.0-cli php7.0-fpm \
     libmcrypt-dev libmcrypt4 libmhash-dev libmhash2 libfreetype6 \
     libfreetype6-dev libgd-dev libgd3 libpng-dev libpng16-16 libjpeg-dev \
     libxpm4 libltdl7 libltdl-dev libreadline-dev libxslt1-dev \
-    php7.0-bz2 libbz2-dev libcurl4-gnutls-dev libzip-dev
+    php7.0-bz2 php7.0-xml libbz2-dev libcurl4-gnutls-dev libzip-dev
 ```
 
 ### Debian 10
@@ -153,7 +153,7 @@ sudo apt install php7.3 php7.3-common php7.3-cli php7.3-fpm \
     libmcrypt-dev libmcrypt4 libmhash-dev libmhash2 libfreetype6 \
     libfreetype6-dev libgd-dev libgd3 libpng-dev libpng16-16 libjpeg-dev \
     libxpm4 libltdl7 libltdl-dev libreadline-dev libxslt1-dev \
-    php7.3-bz2 libbz2-dev libcurl4-gnutls-dev libzip-dev
+    php7.3-bz2 php7.3-xml libbz2-dev libcurl4-gnutls-dev libzip-dev
 ```
 
 ### Debian 11
