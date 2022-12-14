@@ -164,7 +164,7 @@ sudo apt install php7.4 php7.4-common php7.4-cli php7.4-fpm \
     libmcrypt-dev libmcrypt4 libmhash-dev libmhash2 libfreetype6 \
     libfreetype6-dev libgd-dev libgd3 libpng-dev libpng16-16 libjpeg-dev \
     libxpm4 libltdl7 libltdl-dev libreadline-dev libxslt1-dev \
-    php7.4-bz2 libbz2-dev libcurl4-gnutls-dev libzip-dev
+    php7.4-bz2 php7.4-xml libbz2-dev libcurl4-gnutls-dev libzip-dev
 ```
 
 ## Fedora/CentOS Requirements
