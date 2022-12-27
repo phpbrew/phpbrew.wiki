@@ -484,4 +484,6 @@ It can run the `export CFLAGS="-Wno-implicit-function-declaration"` command to s
 
 ### Fatal error: 'capstone/capstone.h' file not found in the macOS 11.x
 
+The related issue is available [here](https://github.com/phpbrew/phpbrew/issues/1275).
+
 It might be happened in the `macOS 11.x`. To resolve the issue, it should run the `brew remove capstone` command to avoid using the package.
