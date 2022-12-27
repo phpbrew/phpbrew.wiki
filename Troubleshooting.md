@@ -28,6 +28,7 @@
 * [Running the phpbrew fpm start command is failed](#running-the-phpbrew-fpm-start-command-is-failed)
 * [Unable to compile gd for php7.2 or 7.3 in Ubuntu 20.04.1 LTS using freetype support](#unable-to-compile-gd-for-php72-or-73-in-ubuntu-20041-lts-using-freetype-support)
 * [PHP build failing readdir_r in the macOS 11.x](#php-build-failing-readdir_r-in-the-macos-11x)
+* [Fatal error: 'capstone/capstone.h' file not found in the macOS 11.x](#fatal-error-capstonecapstoneh-file-not-found-in-the-macos-11x)
 
 
 ### You should not see this, please check if bashrc is sourced in your shell.
@@ -480,3 +481,7 @@ The current solution is described [here](https://github.com/phpbrew/phpbrew/issu
 The issue and solution is described [here](https://github.com/phpbrew/phpbrew/issues/1222).
 
 It can run the `export CFLAGS="-Wno-implicit-function-declaration"` command to set the `CFLAGS` environment variables before running the `phpbrew install` command.
+
+### Fatal error: 'capstone/capstone.h' file not found in the macOS 11.x
+
+It might be happened in the `macOS 11.x`. To resolve the issue, it should run the `brew remove capstone` command to avoid using the package.
