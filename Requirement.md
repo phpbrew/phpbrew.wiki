@@ -9,6 +9,8 @@ The instructions below help you to get things done. Please note that this docume
 * Debian
 * RHEL / CentOS / Rocky Linux / AlmaLinux
 * Fedora
+* openSUSE Tumbleweed/Leap
+* Manjaro/Arch Linux
 
 ## Dependencies
 
