@@ -25,7 +25,7 @@ The instructions below help you to get things done. Please note that this docume
 
 ```
 xcode-select --install
-brew install autoconf pkg-config bzip2 zlib openssl@1.1 oniguruma readline libzip libxml2
+brew install autoconf pkg-config bzip2 zlib openssl@1.1 oniguruma readline libzip libxml2 php
 ```
 
 ## Ubuntu Requirements
