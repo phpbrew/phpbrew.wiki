@@ -273,7 +273,7 @@ For default and fpm variant installation:
 
 ```
 sudo zypper in -t pattern devel_basis 
-sudo zypper in libxml2-devel libopenssl-devel libbz2-devel libxslt-devel libcurl-devel libzip-devel bzip2
+sudo zypper in libxml2-devel libopenssl-devel libbz2-devel libxslt-devel libcurl-devel libzip-devel bzip2 oniguruma-devel
 ```
 
 To install
