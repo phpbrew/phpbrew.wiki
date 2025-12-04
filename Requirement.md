@@ -239,6 +239,13 @@ To compile with `+apxs2`
 sudo yum install httpd-devel
 ```
 
+### Fedora 41/Fedora 42/Fedora 43
+The basic requirements are the same as [Fedora 35/Fedora 36/Fedora 37](#fedora-35fedora-36fedora-37) but you need to install `oniguruma-devel` to avoid this kind of [issue](https://github.com/phpbrew/phpbrew/issues/1394#issue-2789991647).
+
+```bash
+sudo dnf install oniguruma-devel
+```
+
 ## CentOS Requirement
 
 **Please note that you need to disable suhosin patch to run phpbrew.**
