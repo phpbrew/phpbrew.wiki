@@ -420,10 +420,16 @@ The error message sometimes is `Alternatively, you may set the environment varia
 
 Since compiling the `php-7.4+` version with `mbstring` extension, it needs to install the `libonig-dev` package firstly.
 
-For Ubuntu:
+#### For Ubuntu:
 
 ```sh
 sudo apt-get install libonig-dev
+```
+
+#### For Fedora 41/Fedora 42/Fedora 43:
+
+```bash
+sudo dnf install oniguruma-devel
 ```
 
 ### Compiling PHP7.4 with the OpenSSL extension error in Ubuntu 22.04
